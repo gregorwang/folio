@@ -1,0 +1,234 @@
+{
+  "nodes": [
+    {
+      "id": "app",
+      "type": "text",
+      "text": "## 你的 APP\n只交数据：标题、正文、进度、短文字、按钮。不画任何东西",
+      "x": -180,
+      "y": -560,
+      "width": 360,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "id": "live",
+      "type": "text",
+      "text": "## [[实时更新]]\n安卓 16 公共通道：满足九个条件 + 申请提升，系统就提升这条通知",
+      "x": -180,
+      "y": -250,
+      "width": 360,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "cond",
+      "type": "text",
+      "text": "### 九个条件\n标准样式、声明权限、申请提升、常驻、有标题、不自定义、不是分组摘要、不染色、渠道不是 MIN",
+      "x": -640,
+      "y": -250,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "custom",
+      "type": "text",
+      "text": "### [[自定义通知视图]]\n自己设计版面：一用就失去资格",
+      "x": -640,
+      "y": 40,
+      "width": 330,
+      "height": 150,
+      "color": "1"
+    },
+    {
+      "id": "chan",
+      "type": "text",
+      "text": "### [[通知渠道]]\n通知归属的频道；用 DEFAULT 再关声音振动最稳",
+      "x": -640,
+      "y": -520,
+      "width": 330,
+      "height": 160
+    },
+    {
+      "id": "oem",
+      "type": "text",
+      "text": "### [[厂商定制系统]]\n各家决定显眼位置长什么样，可加额外条件",
+      "x": -180,
+      "y": 60,
+      "width": 360,
+      "height": 150
+    },
+    {
+      "id": "chip",
+      "type": "text",
+      "text": "### [[状态栏胶囊]]\n原生安卓的显示：图标 + 短文字或系统倒计时",
+      "x": -640,
+      "y": 320,
+      "width": 330,
+      "height": 150
+    },
+    {
+      "id": "island",
+      "type": "text",
+      "text": "## [[超级岛]]\n小米澎湃 OS 3 的显示：截图里那颗黑色胶囊",
+      "x": -180,
+      "y": 320,
+      "width": 360,
+      "height": 150,
+      "color": "4"
+    },
+    {
+      "id": "now",
+      "type": "text",
+      "text": "### 三星立即栏\nOne UI 8 把实时更新接进 Now Bar",
+      "x": 280,
+      "y": 320,
+      "width": 330,
+      "height": 150
+    },
+    {
+      "id": "focus",
+      "type": "text",
+      "text": "### [[焦点通知]]\n小米私有路：miui.focus.param，要认证、预审、白名单、线上验证",
+      "x": 420,
+      "y": -250,
+      "width": 360,
+      "height": 180,
+      "color": "2"
+    },
+    {
+      "id": "fg",
+      "type": "text",
+      "text": "### [[前台服务]]\n用户知道的后台工作；它的常驻通知可直接做成实时更新",
+      "x": 420,
+      "y": -560,
+      "width": 340,
+      "height": 160
+    },
+    {
+      "id": "deg",
+      "type": "text",
+      "text": "### [[优雅降级]]\n安卓 15 及以下、用户关掉实时更新：退回普通常驻通知，不崩溃",
+      "x": 420,
+      "y": 40,
+      "width": 360,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "fake",
+      "type": "text",
+      "text": "### 悬浮窗假岛\n自己画在屏幕上：位置不准、易被杀、和系统岛打架",
+      "x": -1060,
+      "y": 40,
+      "width": 330,
+      "height": 160,
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "app",
+      "fromSide": "bottom",
+      "toNode": "live",
+      "toSide": "top",
+      "label": "发标准通知"
+    },
+    {
+      "id": "e2",
+      "fromNode": "cond",
+      "fromSide": "right",
+      "toNode": "live",
+      "toSide": "left",
+      "label": "全部满足才提升"
+    },
+    {
+      "id": "e3",
+      "fromNode": "custom",
+      "fromSide": "top",
+      "toNode": "cond",
+      "toSide": "bottom",
+      "label": "违反第 6 条"
+    },
+    {
+      "id": "e4",
+      "fromNode": "chan",
+      "fromSide": "bottom",
+      "toNode": "cond",
+      "toSide": "top",
+      "label": "第 9 条的对象"
+    },
+    {
+      "id": "e5",
+      "fromNode": "live",
+      "fromSide": "bottom",
+      "toNode": "oem",
+      "toSide": "top",
+      "label": "交给厂商显示"
+    },
+    {
+      "id": "e6",
+      "fromNode": "oem",
+      "fromSide": "left",
+      "toNode": "chip",
+      "toSide": "top",
+      "label": "原生安卓"
+    },
+    {
+      "id": "e7",
+      "fromNode": "oem",
+      "fromSide": "bottom",
+      "toNode": "island",
+      "toSide": "top",
+      "label": "小米"
+    },
+    {
+      "id": "e8",
+      "fromNode": "oem",
+      "fromSide": "right",
+      "toNode": "now",
+      "toSide": "top",
+      "label": "三星"
+    },
+    {
+      "id": "e9",
+      "fromNode": "focus",
+      "fromSide": "bottom",
+      "toNode": "island",
+      "toSide": "right",
+      "label": "另一条入口（要授权）"
+    },
+    {
+      "id": "e10",
+      "fromNode": "fg",
+      "fromSide": "left",
+      "toNode": "app",
+      "toSide": "right",
+      "label": "保持 APP 能持续更新"
+    },
+    {
+      "id": "e11",
+      "fromNode": "live",
+      "fromSide": "right",
+      "toNode": "deg",
+      "toSide": "left",
+      "label": "条件不满足或旧系统时"
+    },
+    {
+      "id": "e12",
+      "fromNode": "fake",
+      "fromSide": "right",
+      "toNode": "custom",
+      "toSide": "left",
+      "label": "同类错误：自己画"
+    },
+    {
+      "id": "e13",
+      "fromNode": "focus",
+      "fromSide": "left",
+      "toNode": "live",
+      "toSide": "right",
+      "label": "对比：私有 vs 公共"
+    }
+  ]
+}

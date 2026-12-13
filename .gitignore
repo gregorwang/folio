@@ -1,0 +1,13 @@
+# Obsidian 本地工作区与临时文件（避免 PC 与 iPad 跨端同步时频繁冲突）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/data.json
+.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp

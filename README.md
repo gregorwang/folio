@@ -1,6 +1,6 @@
-# Obsidian Reading Vault
+# Folio
 
-> 个人移动阅读与深度思考知识库，面向 **GitHub + Obsidian（iPad 为主）** 跨端同步阅读场景设计。
+> 个人典藏阅读与深度思考库，面向 **GitHub + Obsidian（iPad 为主）** 跨端同步阅读场景设计。
 
 ## 知识库结构
 
@@ -31,7 +31,7 @@
 1. 在 GitHub 生成一个仅授权本仓库的 **Fine-grained Personal Access Token**（权限：`Contents: Read and write`）。
 2. 在 iPad Obsidian 中安装社区插件 **Git**（作者：Vinzent / Denis Olehov）。
 3. 打开命令面板，运行 `Git: Clone an existing remote repo`：
-   - 仓库地址：`https://github.com/gregorwang/obsidian-reading-vault.git`
+   - 仓库地址：`https://github.com/gregorwang/folio.git`
    - 认证凭据：用户名填 `gregorwang`，密码/Token 填生成的 GitHub PAT
 4. 建议在插件设置中开启：
    - `Auto pull on startup`（启动自动拉取，保证在 iPad 上立刻看到新推送的文档）

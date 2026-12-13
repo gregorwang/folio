@@ -1,0 +1,346 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 回避的循环\n累 → 不看 → 往好处想 → 不着急 → 空窗变长 → 更不敢看",
+   "x": 0,
+   "y": 0,
+   "width": 380,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "signal",
+   "type": "text",
+   "text": "### 2025 年 12 月的信号\n「你们工资高了」+ 同组另一地 4500：招聘方视角下的报价",
+   "x": 0,
+   "y": -420,
+   "width": 380,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "res",
+   "type": "text",
+   "text": "### [[保留工资]]\n心里那条最低线，锚在上一份工资 5500，下降很慢",
+   "x": -480,
+   "y": -420,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "sig",
+   "type": "text",
+   "text": "### [[信号理论]]\n人人都能用 AI 做 demo，demo 就不再能区分人",
+   "x": 480,
+   "y": -420,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "burn",
+   "type": "text",
+   "text": "### [[职业倦怠]]\n三年高强度审核，精力被耗尽，不想思考长远",
+   "x": -860,
+   "y": -200,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "scar",
+   "type": "text",
+   "text": "### [[稀缺心态]]\n带宽被不安和疲惫占满，长远的事被挤出视野",
+   "x": -860,
+   "y": 20,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "ost",
+   "type": "text",
+   "text": "### [[鸵鸟效应]]\n预感坏消息，就不去看本来一小时就能查到的市场",
+   "x": -480,
+   "y": 200,
+   "width": 320,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "opt",
+   "type": "text",
+   "text": "### [[乐观偏差]]\n「最坏也有 5500」：把一般情况当成了最坏情况",
+   "x": -480,
+   "y": 420,
+   "width": 320,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "pres",
+   "type": "text",
+   "text": "### [[现在偏差]]\n想方向让人难受、回报又远，于是一天天往后推",
+   "x": -860,
+   "y": 280,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "gap",
+   "type": "text",
+   "text": "### 空窗越长越难\n简历空窗变长，招聘方回音变少（Kroft 等，2013）",
+   "x": 0,
+   "y": 330,
+   "width": 380,
+   "height": 150
+  },
+  {
+   "id": "hind",
+   "type": "text",
+   "text": "### [[后见之明偏差]]\n「那天就该学日语」：用现在知道的事审判当时的自己",
+   "x": 480,
+   "y": -200,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "self",
+   "type": "text",
+   "text": "### [[自选择偏差]]\n小红书上「N1 也没用」的帖子不是随机样本",
+   "x": 480,
+   "y": 420,
+   "width": 320,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "panic",
+   "type": "text",
+   "text": "### 从逃避跳到恐慌\n悲观的判断和乐观的判断一样，都需要检查",
+   "x": 480,
+   "y": 200,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "comp",
+   "type": "text",
+   "text": "### [[自我同情]]\n承认错了，也承认这是人之常情，才敢反复回头看",
+   "x": 480,
+   "y": 20,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "pm",
+   "type": "text",
+   "text": "### [[事前验尸]]\n假设一年后失败了，写下原因",
+   "x": 1000,
+   "y": -300,
+   "width": 320,
+   "height": 150,
+   "color": "4"
+  },
+  {
+   "id": "out",
+   "type": "text",
+   "text": "### [[外部视角]]\n先看和自己背景相似的人通常结果如何",
+   "x": 1000,
+   "y": -100,
+   "width": 320,
+   "height": 150,
+   "color": "4"
+  },
+  {
+   "id": "smoke",
+   "type": "text",
+   "text": "### [[冒烟测试]]\n投 20 份简历试水，提前定好判断标准",
+   "x": 1000,
+   "y": 100,
+   "width": 320,
+   "height": 150,
+   "color": "4"
+  },
+  {
+   "id": "pref",
+   "type": "text",
+   "text": "### [[陈述偏好与显示偏好]]\n自己的想象是陈述，招聘方的回复率是显示",
+   "x": 1000,
+   "y": 300,
+   "width": 320,
+   "height": 150
+  },
+  {
+   "id": "weekly",
+   "type": "text",
+   "text": "### 每周复盘\n每周问一句「这周我在回避看什么」，休息要有截止日",
+   "x": 1000,
+   "y": 520,
+   "width": 320,
+   "height": 150,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "signal",
+   "fromSide": "left",
+   "toNode": "res",
+   "toSide": "right",
+   "label": "没被听懂，因为锚定"
+  },
+  {
+   "id": "e2",
+   "fromNode": "signal",
+   "fromSide": "bottom",
+   "toNode": "center",
+   "toSide": "top",
+   "label": "被回避"
+  },
+  {
+   "id": "e3",
+   "fromNode": "sig",
+   "fromSide": "bottom",
+   "toNode": "center",
+   "toSide": "top",
+   "label": "demo 计划没被检验"
+  },
+  {
+   "id": "e4",
+   "fromNode": "burn",
+   "fromSide": "bottom",
+   "toNode": "scar",
+   "toSide": "top",
+   "label": "常常同时出现"
+  },
+  {
+   "id": "e5",
+   "fromNode": "burn",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "导致"
+  },
+  {
+   "id": "e6",
+   "fromNode": "scar",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "加重"
+  },
+  {
+   "id": "e7",
+   "fromNode": "ost",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "属于循环的一环"
+  },
+  {
+   "id": "e8",
+   "fromNode": "opt",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "填补信息空白"
+  },
+  {
+   "id": "e9",
+   "fromNode": "pres",
+   "fromSide": "right",
+   "toNode": "ost",
+   "toSide": "left",
+   "label": "一起导致拖延"
+  },
+  {
+   "id": "e10",
+   "fromNode": "center",
+   "fromSide": "bottom",
+   "toNode": "gap",
+   "toSide": "top",
+   "label": "导致"
+  },
+  {
+   "id": "e11",
+   "fromNode": "gap",
+   "fromSide": "left",
+   "toNode": "ost",
+   "toSide": "right",
+   "label": "让人更不敢看"
+  },
+  {
+   "id": "e12",
+   "fromNode": "res",
+   "fromSide": "bottom",
+   "toNode": "opt",
+   "toSide": "top",
+   "label": "垫高了心里的地板"
+  },
+  {
+   "id": "e13",
+   "fromNode": "hind",
+   "fromSide": "bottom",
+   "toNode": "comp",
+   "toSide": "top",
+   "label": "对比：别审判当时的自己"
+  },
+  {
+   "id": "e14",
+   "fromNode": "self",
+   "fromSide": "top",
+   "toNode": "panic",
+   "toSide": "bottom",
+   "label": "导致"
+  },
+  {
+   "id": "e15",
+   "fromNode": "panic",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "同一个毛病换了方向"
+  },
+  {
+   "id": "e16",
+   "fromNode": "pm",
+   "fromSide": "right",
+   "toNode": "opt",
+   "toSide": "left",
+   "label": "对付"
+  },
+  {
+   "id": "e17",
+   "fromNode": "out",
+   "fromSide": "left",
+   "toNode": "self",
+   "toSide": "right",
+   "label": "找对样本来对付"
+  },
+  {
+   "id": "e18",
+   "fromNode": "smoke",
+   "fromSide": "bottom",
+   "toNode": "pref",
+   "toSide": "top",
+   "label": "用来看到"
+  },
+  {
+   "id": "e19",
+   "fromNode": "smoke",
+   "fromSide": "left",
+   "toNode": "ost",
+   "toSide": "right",
+   "label": "对付"
+  },
+  {
+   "id": "e20",
+   "fromNode": "weekly",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "打断"
+  }
+ ]
+}

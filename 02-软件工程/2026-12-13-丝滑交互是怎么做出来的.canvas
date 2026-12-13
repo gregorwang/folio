@@ -1,0 +1,372 @@
+{
+  "nodes": [
+    {
+      "id": "center",
+      "type": "text",
+      "text": "## 丝滑交互\n快、连、跟手、诚实、克制五件事叠在一起的结果，不只是动画曲线",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 170,
+      "color": "4"
+    },
+    {
+      "id": "fast",
+      "type": "text",
+      "text": "### 快\n任何操作 0.1 秒内有看得见的反应",
+      "x": -820,
+      "y": -520,
+      "width": 300,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "cont",
+      "type": "text",
+      "text": "### 连\n东西从哪来回哪去，眼睛一路跟着",
+      "x": -820,
+      "y": -40,
+      "width": 300,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "hand",
+      "type": "text",
+      "text": "### 跟手\n手指在时一比一，离开后接住速度，随时可打断",
+      "x": 820,
+      "y": -520,
+      "width": 300,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "honest",
+      "type": "text",
+      "text": "### 诚实\n每一刻都清楚现在是什么状态",
+      "x": 820,
+      "y": -40,
+      "width": 300,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "restraint",
+      "type": "text",
+      "text": "### 克制\n每天上百次的操作不加动画",
+      "x": 0,
+      "y": -560,
+      "width": 300,
+      "height": 130,
+      "color": "5"
+    },
+    {
+      "id": "lat",
+      "type": "text",
+      "text": "### [[感知延迟]]\n用户感觉到的等待，和真实耗时不是一回事",
+      "x": -1260,
+      "y": -700,
+      "width": 320,
+      "height": 150
+    },
+    {
+      "id": "opt",
+      "type": "text",
+      "text": "### [[乐观更新]]\n先显示结果，后台确认，失败回滚",
+      "x": -1260,
+      "y": -460,
+      "width": 320,
+      "height": 150
+    },
+    {
+      "id": "shared",
+      "type": "text",
+      "text": "### [[共享元素转场]]\n同一个东西在两个页面间连续变形",
+      "x": -1260,
+      "y": -120,
+      "width": 320,
+      "height": 150
+    },
+    {
+      "id": "spring",
+      "type": "text",
+      "text": "### [[弹簧动画]]\n描述材质而不是时长，被打断时能顺着改道",
+      "x": 380,
+      "y": -900,
+      "width": 340,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "interrupt",
+      "type": "text",
+      "text": "### [[可中断动画]]\n动画期间照样接受输入，直接改目标",
+      "x": 1260,
+      "y": -760,
+      "width": 320,
+      "height": 150
+    },
+    {
+      "id": "vel",
+      "type": "text",
+      "text": "### [[速度交接]]\n松手速度交给动画，像把东西扔出去",
+      "x": 1260,
+      "y": -520,
+      "width": 320,
+      "height": 150
+    },
+    {
+      "id": "sm",
+      "type": "text",
+      "text": "### [[UI状态机]]\n列出所有状态和切换，每条切换都是一次转场",
+      "x": 1260,
+      "y": -120,
+      "width": 340,
+      "height": 160
+    },
+    {
+      "id": "stream",
+      "type": "text",
+      "text": "### [[流式输出]]\n结果边生成边显示，按稳定节奏、中文按词切",
+      "x": 1260,
+      "y": 120,
+      "width": 340,
+      "height": 160
+    },
+    {
+      "id": "hap",
+      "type": "text",
+      "text": "### [[触觉反馈]]\n越少越好，用系统常量，不要嗡嗡",
+      "x": -420,
+      "y": 360,
+      "width": 320,
+      "height": 150
+    },
+    {
+      "id": "live",
+      "type": "text",
+      "text": "### [[实时更新]]\n安卓 16 让持续进行中的状态出现在 App 外面",
+      "x": 0,
+      "y": 360,
+      "width": 340,
+      "height": 160
+    },
+    {
+      "id": "island",
+      "type": "text",
+      "text": "### [[超级岛]]\n小米把实时更新画成状态栏上的岛",
+      "x": 0,
+      "y": 620,
+      "width": 320,
+      "height": 140
+    },
+    {
+      "id": "frame",
+      "type": "text",
+      "text": "### [[掉帧]]\n120Hz 下每帧只有约 8.3 毫秒，超时就抖",
+      "x": -820,
+      "y": 360,
+      "width": 320,
+      "height": 150,
+      "color": "1"
+    },
+    {
+      "id": "ai",
+      "type": "text",
+      "text": "### AI 编码代理\n看不见画面、摸不到手感，只听到形容词，就用默认值",
+      "x": -420,
+      "y": -1000,
+      "width": 340,
+      "height": 160,
+      "color": "1"
+    },
+    {
+      "id": "spec",
+      "type": "text",
+      "text": "### [[动效规格]]\n把感觉写成可验证的行为：弹簧、打断规则、时间预算、禁止项",
+      "x": -860,
+      "y": -1000,
+      "width": 360,
+      "height": 170,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "center",
+      "fromSide": "left",
+      "toNode": "fast",
+      "toSide": "right",
+      "label": "由它组成"
+    },
+    {
+      "id": "e2",
+      "fromNode": "center",
+      "fromSide": "left",
+      "toNode": "cont",
+      "toSide": "right",
+      "label": "由它组成"
+    },
+    {
+      "id": "e3",
+      "fromNode": "center",
+      "fromSide": "right",
+      "toNode": "hand",
+      "toSide": "left",
+      "label": "由它组成"
+    },
+    {
+      "id": "e4",
+      "fromNode": "center",
+      "fromSide": "right",
+      "toNode": "honest",
+      "toSide": "left",
+      "label": "由它组成"
+    },
+    {
+      "id": "e5",
+      "fromNode": "center",
+      "fromSide": "top",
+      "toNode": "restraint",
+      "toSide": "bottom",
+      "label": "由它组成"
+    },
+    {
+      "id": "e6",
+      "fromNode": "fast",
+      "fromSide": "left",
+      "toNode": "lat",
+      "toSide": "right",
+      "label": "衡量的是"
+    },
+    {
+      "id": "e7",
+      "fromNode": "opt",
+      "fromSide": "right",
+      "toNode": "lat",
+      "toSide": "bottom",
+      "label": "缩短"
+    },
+    {
+      "id": "e8",
+      "fromNode": "cont",
+      "fromSide": "left",
+      "toNode": "shared",
+      "toSide": "right",
+      "label": "典型做法"
+    },
+    {
+      "id": "e9",
+      "fromNode": "hand",
+      "fromSide": "right",
+      "toNode": "interrupt",
+      "toSide": "left",
+      "label": "要求"
+    },
+    {
+      "id": "e10",
+      "fromNode": "hand",
+      "fromSide": "right",
+      "toNode": "vel",
+      "toSide": "left",
+      "label": "要求"
+    },
+    {
+      "id": "e11",
+      "fromNode": "spring",
+      "fromSide": "right",
+      "toNode": "interrupt",
+      "toSide": "top",
+      "label": "天然支持"
+    },
+    {
+      "id": "e12",
+      "fromNode": "spring",
+      "fromSide": "right",
+      "toNode": "vel",
+      "toSide": "left",
+      "label": "保留速度"
+    },
+    {
+      "id": "e13",
+      "fromNode": "honest",
+      "fromSide": "right",
+      "toNode": "sm",
+      "toSide": "left",
+      "label": "靠它想清楚"
+    },
+    {
+      "id": "e14",
+      "fromNode": "honest",
+      "fromSide": "right",
+      "toNode": "stream",
+      "toSide": "left",
+      "label": "AI 产品里的做法"
+    },
+    {
+      "id": "e15",
+      "fromNode": "stream",
+      "fromSide": "bottom",
+      "toNode": "lat",
+      "toSide": "bottom",
+      "label": "缩短"
+    },
+    {
+      "id": "e16",
+      "fromNode": "center",
+      "fromSide": "bottom",
+      "toNode": "hap",
+      "toSide": "top",
+      "label": "系统层补充"
+    },
+    {
+      "id": "e17",
+      "fromNode": "center",
+      "fromSide": "bottom",
+      "toNode": "live",
+      "toSide": "top",
+      "label": "延伸到 App 外"
+    },
+    {
+      "id": "e18",
+      "fromNode": "live",
+      "fromSide": "bottom",
+      "toNode": "island",
+      "toSide": "top",
+      "label": "小米上的样子"
+    },
+    {
+      "id": "e19",
+      "fromNode": "restraint",
+      "fromSide": "left",
+      "toNode": "frame",
+      "toSide": "top",
+      "label": "也包括少掉帧"
+    },
+    {
+      "id": "e20",
+      "fromNode": "ai",
+      "fromSide": "left",
+      "toNode": "spec",
+      "toSide": "right",
+      "label": "需要先给它"
+    },
+    {
+      "id": "e21",
+      "fromNode": "spec",
+      "fromSide": "right",
+      "toNode": "spring",
+      "toSide": "left",
+      "label": "写明用什么"
+    },
+    {
+      "id": "e22",
+      "fromNode": "spec",
+      "fromSide": "bottom",
+      "toNode": "frame",
+      "toSide": "top",
+      "label": "写明测到什么程度"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 日语是门票，不是录用理由\n决定录用的是：签证对不对得上、有没有对方用得上的经验、口语撑不撑得住、找的是不是缺人的赛道",
+   "x": -200,
+   "y": 0,
+   "width": 420,
+   "height": 190,
+   "color": "4"
+  },
+  {
+   "id": "post",
+   "type": "text",
+   "text": "### 那条帖子（个案）\n特定技能介护 + 东京 + 自己去公开市场找 + 口语弱 + 刚来不久，四处被拒",
+   "x": -200,
+   "y": -420,
+   "width": 420,
+   "height": 160,
+   "color": "1"
+  },
+  {
+   "id": "base",
+   "type": "text",
+   "text": "### [[基础比率忽视]]\n只看生动个案，忘了对照整体比例",
+   "x": -760,
+   "y": -560,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "surv",
+   "type": "text",
+   "text": "### [[幸存者偏差]]\n中介只展示成功者，「大把工作」「98% 就业率」流行",
+   "x": -760,
+   "y": -360,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "self",
+   "type": "text",
+   "text": "### [[自选择偏差]]\n会发帖的多是特别惨或特别顺的人",
+   "x": -760,
+   "y": -160,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "outside",
+   "type": "text",
+   "text": "### [[外部视角]]\n先看一群类似的人的结果，再看自己（七个一手经历）",
+   "x": -760,
+   "y": 40,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "ratio",
+   "type": "text",
+   "text": "### [[有效求人倍率]]\n介护 3.96，一般事务 0.30（2026 年 10 月）",
+   "x": 360,
+   "y": -560,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "mismatch",
+   "type": "text",
+   "text": "### [[结构性错配]]\n总量缺人，但缺的是一线；白领岗日本人自己在抢",
+   "x": 360,
+   "y": -360,
+   "width": 340,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "cost",
+   "type": "text",
+   "text": "### [[雇佣的隐性成本]]\n手续、支援义务、沟通、离职风险；设施缺人也可能不录用",
+   "x": 360,
+   "y": -160,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "ssw",
+   "type": "text",
+   "text": "### [[特定技能签证]]\n一线、只限领域、N4 起步、最长 5 年；主渠道是海外中介",
+   "x": 900,
+   "y": -460,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "gijinkoku",
+   "type": "text",
+   "text": "### [[技人国签证]]\n白领、看学历和关联性；2026 年起部分岗位要 B2 证明",
+   "x": 900,
+   "y": -260,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "shinsotsu",
+   "type": "text",
+   "text": "### [[新卒一括采用]]\n看潜力；留学生 77% 有 N1，内定率 45.6% 对日本学生 87.3%",
+   "x": 900,
+   "y": -40,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "daini",
+   "type": "text",
+   "text": "### [[第二新卒]]\n毕业约 3 年内、有经验，看人品；默认熟悉日本就活",
+   "x": 900,
+   "y": 160,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "nec",
+   "type": "text",
+   "text": "### [[必要条件与充分条件]]\nN1 是必要条件，不是充分条件",
+   "x": -200,
+   "y": 300,
+   "width": 420,
+   "height": 140
+  },
+  {
+   "id": "signal",
+   "type": "text",
+   "text": "### [[信号理论]]\n证书是便宜的信号，但不考口语，所以企业再用面试筛一次",
+   "x": -760,
+   "y": 260,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "speak",
+   "type": "text",
+   "text": "### 口语与面试\n87.7% 的大企业面试全用日语；JLPT 不考口语",
+   "x": 360,
+   "y": 120,
+   "width": 340,
+   "height": 150
+  },
+  {
+   "id": "smoke",
+   "type": "text",
+   "text": "### [[冒烟测试]]\n搜 50 条招聘、找 3 个走通的人、录一次模拟面试，用市场反馈校准",
+   "x": -200,
+   "y": 520,
+   "width": 420,
+   "height": 150,
+   "color": "5"
+  },
+  {
+   "id": "paths",
+   "type": "text",
+   "text": "### 五条路的取舍\n国内直接中途 / 先做对日工作 / 留学再就活 / 特定技能 / 日语留在国内用（由你决定）",
+   "x": 360,
+   "y": 380,
+   "width": 400,
+   "height": 170
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "post",
+   "toNode": "center",
+   "label": "放进基础比率里理解"
+  },
+  {
+   "id": "e2",
+   "fromNode": "base",
+   "toNode": "post",
+   "label": "误读个案"
+  },
+  {
+   "id": "e3",
+   "fromNode": "surv",
+   "toNode": "post",
+   "label": "放大另一种极端"
+  },
+  {
+   "id": "e4",
+   "fromNode": "self",
+   "toNode": "post",
+   "label": "帖子样本不随机"
+  },
+  {
+   "id": "e5",
+   "fromNode": "outside",
+   "toNode": "center",
+   "label": "对照同类人的结果"
+  },
+  {
+   "id": "e6",
+   "fromNode": "ratio",
+   "toNode": "mismatch",
+   "label": "揭示"
+  },
+  {
+   "id": "e7",
+   "fromNode": "mismatch",
+   "toNode": "center",
+   "label": "解释为什么日语不够"
+  },
+  {
+   "id": "e8",
+   "fromNode": "cost",
+   "toNode": "post",
+   "label": "解释设施为何拒绝"
+  },
+  {
+   "id": "e9",
+   "fromNode": "ssw",
+   "toNode": "post",
+   "label": "发帖人的签证"
+  },
+  {
+   "id": "e10",
+   "fromNode": "ssw",
+   "toNode": "cost",
+   "label": "带来额外手续"
+  },
+  {
+   "id": "e11",
+   "fromNode": "gijinkoku",
+   "toNode": "center",
+   "label": "白领的第一道关"
+  },
+  {
+   "id": "e12",
+   "fromNode": "shinsotsu",
+   "toNode": "nec",
+   "label": "数据证明"
+  },
+  {
+   "id": "e13",
+   "fromNode": "daini",
+   "toNode": "shinsotsu",
+   "label": "错过之后的门"
+  },
+  {
+   "id": "e14",
+   "fromNode": "nec",
+   "toNode": "center",
+   "label": "概括"
+  },
+  {
+   "id": "e15",
+   "fromNode": "signal",
+   "toNode": "speak",
+   "label": "证书之外还要面试"
+  },
+  {
+   "id": "e16",
+   "fromNode": "speak",
+   "toNode": "center",
+   "label": "最常卡人的地方"
+  },
+  {
+   "id": "e17",
+   "fromNode": "center",
+   "toNode": "smoke",
+   "label": "落到行动"
+  },
+  {
+   "id": "e18",
+   "fromNode": "smoke",
+   "toNode": "paths",
+   "label": "帮你选择"
+  },
+  {
+   "id": "e19",
+   "fromNode": "mismatch",
+   "toNode": "paths",
+   "label": "决定赛道"
+  }
+ ]
+}

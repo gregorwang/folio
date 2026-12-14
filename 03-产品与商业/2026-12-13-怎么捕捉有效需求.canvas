@@ -1,220 +1,34 @@
 {
-  "nodes": [
-    {
-      "id": "center",
-      "type": "text",
-      "text": "## [[有效需求]]\n有人愿意并能够为它付出代价、找得到、也愿意换过来的需求",
-      "x": 0,
-      "y": 0,
-      "width": 360,
-      "height": 170,
-      "color": "4"
-    },
-    {
-      "id": "noise",
-      "type": "text",
-      "text": "### 老办法的信号\n差评、搜索提示、社交帖子：收集的是意见，代价几乎为零",
-      "x": -760,
-      "y": -360,
-      "width": 320,
-      "height": 160,
-      "color": "1"
-    },
-    {
-      "id": "sel",
-      "type": "text",
-      "text": "### [[自选择偏差]]\n写评论、发帖的人是自己挑出来的，偏向情绪最强的少数",
-      "x": -760,
-      "y": -130,
-      "width": 320,
-      "height": 160
-    },
-    {
-      "id": "pref",
-      "type": "text",
-      "text": "### [[陈述偏好与显示偏好]]\n嘴上说的和实际做的常常不一样，以做的为准",
-      "x": -380,
-      "y": -360,
-      "width": 320,
-      "height": 160
-    },
-    {
-      "id": "work",
-      "type": "text",
-      "text": "### [[现有替代方案]]\n有人已经在花钱、花时间凑合：最强的需求信号",
-      "x": 420,
-      "y": -360,
-      "width": 320,
-      "height": 160,
-      "color": "4"
-    },
-    {
-      "id": "mom",
-      "type": "text",
-      "text": "### [[妈妈测试]]\n只问过去的具体行为，不问意见和将来",
-      "x": -760,
-      "y": 300,
-      "width": 320,
-      "height": 150,
-      "color": "5"
-    },
-    {
-      "id": "jtbd",
-      "type": "text",
-      "text": "### [[待办任务理论]]\n人雇产品完成一件活，看清活才看清对手",
-      "x": -380,
-      "y": 300,
-      "width": 320,
-      "height": 150,
-      "color": "5"
-    },
-    {
-      "id": "force",
-      "type": "text",
-      "text": "### [[转换四力]]\n推力+拉力 对抗 焦虑+习惯，决定换不换",
-      "x": -380,
-      "y": 540,
-      "width": 320,
-      "height": 150,
-      "color": "5"
-    },
-    {
-      "id": "kano",
-      "type": "text",
-      "text": "### [[卡诺模型]]\n需求分基本型、期望型、兴奋型，作用不同",
-      "x": 0,
-      "y": 300,
-      "width": 320,
-      "height": 150,
-      "color": "5"
-    },
-    {
-      "id": "smoke",
-      "type": "text",
-      "text": "### [[冒烟测试]]\n落地页、价格页、假门、预售：让人付出真实代价",
-      "x": 420,
-      "y": 300,
-      "width": 320,
-      "height": 150,
-      "color": "3"
-    },
-    {
-      "id": "pmf",
-      "type": "text",
-      "text": "### [[产品市场契合]]\n上线后：失去它会不会非常失望",
-      "x": 420,
-      "y": 540,
-      "width": 320,
-      "height": 150,
-      "color": "3"
-    },
-    {
-      "id": "artn",
-      "type": "text",
-      "text": "### 本文\n[[2026-12-13-怎么捕捉有效需求]]",
-      "x": 0,
-      "y": -360,
-      "width": 320,
-      "height": 120,
-      "color": "6"
-    }
-  ],
-  "edges": [
-    {
-      "id": "e1",
-      "fromNode": "noise",
-      "fromSide": "right",
-      "toNode": "sel",
-      "toSide": "left",
-      "label": "受它影响"
-    },
-    {
-      "id": "e2",
-      "fromNode": "noise",
-      "fromSide": "right",
-      "toNode": "pref",
-      "toSide": "left",
-      "label": "只能看到陈述偏好"
-    },
-    {
-      "id": "e3",
-      "fromNode": "pref",
-      "fromSide": "bottom",
-      "toNode": "center",
-      "toSide": "left",
-      "label": "以显示偏好判断"
-    },
-    {
-      "id": "e4",
-      "fromNode": "work",
-      "fromSide": "bottom",
-      "toNode": "center",
-      "toSide": "right",
-      "label": "最强证据"
-    },
-    {
-      "id": "e5",
-      "fromNode": "mom",
-      "fromSide": "top",
-      "toNode": "center",
-      "toSide": "left",
-      "label": "访谈里分辨"
-    },
-    {
-      "id": "e6",
-      "fromNode": "jtbd",
-      "fromSide": "top",
-      "toNode": "center",
-      "toSide": "bottom",
-      "label": "找到真正的活和对手"
-    },
-    {
-      "id": "e7",
-      "fromNode": "jtbd",
-      "fromSide": "bottom",
-      "toNode": "force",
-      "toSide": "top",
-      "label": "转换访谈里用"
-    },
-    {
-      "id": "e8",
-      "fromNode": "force",
-      "fromSide": "right",
-      "toNode": "work",
-      "toSide": "bottom",
-      "label": "对抗现有方案的习惯"
-    },
-    {
-      "id": "e9",
-      "fromNode": "kano",
-      "fromSide": "top",
-      "toNode": "center",
-      "toSide": "bottom",
-      "label": "区分需求类型"
-    },
-    {
-      "id": "e10",
-      "fromNode": "smoke",
-      "fromSide": "top",
-      "toNode": "center",
-      "toSide": "right",
-      "label": "用代价验证"
-    },
-    {
-      "id": "e11",
-      "fromNode": "smoke",
-      "fromSide": "bottom",
-      "toNode": "pmf",
-      "toSide": "top",
-      "label": "做出来以后接着验证"
-    },
-    {
-      "id": "e12",
-      "fromNode": "artn",
-      "fromSide": "bottom",
-      "toNode": "center",
-      "toSide": "top",
-      "label": "讲的就是它"
-    }
-  ]
+	"nodes":[
+		{"id":"center","type":"text","text":"## [[有效需求]]\n有人愿意并能够为它付出代价、找得到、也愿意换过来的需求","x":0,"y":0,"width":360,"height":170,"color":"4"},
+		{"id":"noise","type":"text","text":"### 老办法的信号\n差评、搜索提示、社交帖子：收集的是意见，代价几乎为零","x":-760,"y":-360,"width":320,"height":160,"color":"1"},
+		{"id":"sel","type":"text","text":"### [[自选择偏差]]\n写评论、发帖的人是自己挑出来的，偏向情绪最强的少数","x":-760,"y":-130,"width":320,"height":160},
+		{"id":"pref","type":"text","text":"### [[陈述偏好与显示偏好]]\n嘴上说的和实际做的常常不一样，以做的为准","x":-380,"y":-360,"width":320,"height":160},
+		{"id":"work","type":"text","text":"### [[现有替代方案]]\n有人已经在花钱、花时间凑合：最强的需求信号","x":420,"y":-360,"width":320,"height":160,"color":"4"},
+		{"id":"mom","type":"text","text":"### [[妈妈测试]]\n只问过去的具体行为，不问意见和将来","x":-760,"y":300,"width":320,"height":150,"color":"5"},
+		{"id":"jtbd","type":"text","text":"### [[待办任务理论]]\n人雇产品完成一件活，看清活才看清对手","x":-380,"y":300,"width":320,"height":150,"color":"5"},
+		{"id":"force","type":"text","text":"### [[转换四力]]\n推力+拉力 对抗 焦虑+习惯，决定换不换","x":-380,"y":540,"width":320,"height":150,"color":"5"},
+		{"id":"kano","type":"text","text":"### [[卡诺模型]]\n需求分基本型、期望型、兴奋型，作用不同","x":0,"y":300,"width":320,"height":150,"color":"5"},
+		{"id":"smoke","type":"text","text":"### [[冒烟测试]]\n落地页、价格页、假门、预售：让人付出真实代价","x":420,"y":300,"width":320,"height":150,"color":"3"},
+		{"id":"pmf","type":"text","text":"### [[产品市场契合]]\n上线后：失去它会不会非常失望","x":420,"y":540,"width":320,"height":150,"color":"3"},
+		{"id":"artn","type":"text","text":"### 本文\n[[2026-12-13-怎么捕捉有效需求]]","x":0,"y":-360,"width":320,"height":120,"color":"6"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"noise","fromSide":"right","toNode":"sel","toSide":"left","label":"受它影响"},
+		{"id":"e2","fromNode":"noise","fromSide":"right","toNode":"pref","toSide":"left","label":"只能看到陈述偏好"},
+		{"id":"e3","fromNode":"pref","fromSide":"bottom","toNode":"center","toSide":"left","label":"以显示偏好判断"},
+		{"id":"e4","fromNode":"work","fromSide":"bottom","toNode":"center","toSide":"right","label":"最强证据"},
+		{"id":"e5","fromNode":"mom","fromSide":"top","toNode":"center","toSide":"left","label":"访谈里分辨"},
+		{"id":"e6","fromNode":"jtbd","fromSide":"top","toNode":"center","toSide":"bottom","label":"找到真正的活和对手"},
+		{"id":"e7","fromNode":"jtbd","fromSide":"bottom","toNode":"force","toSide":"top","label":"转换访谈里用"},
+		{"id":"e8","fromNode":"force","fromSide":"right","toNode":"work","toSide":"bottom","label":"对抗现有方案的习惯"},
+		{"id":"e9","fromNode":"kano","fromSide":"top","toNode":"center","toSide":"bottom","label":"区分需求类型"},
+		{"id":"e10","fromNode":"smoke","fromSide":"top","toNode":"center","toSide":"right","label":"用代价验证"},
+		{"id":"e11","fromNode":"smoke","fromSide":"bottom","toNode":"pmf","toSide":"top","label":"做出来以后接着验证"},
+		{"id":"e12","fromNode":"artn","fromSide":"bottom","toNode":"center","toSide":"top","label":"讲的就是它"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }

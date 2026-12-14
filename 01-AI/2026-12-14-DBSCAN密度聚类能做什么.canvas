@@ -1,0 +1,178 @@
+{
+	"nodes": [
+		{
+			"id": "center",
+			"type": "text",
+			"text": "## [[DBSCAN]]\n半径 ε 内至少 minPts 个点算「密」，密区连成一片就是一个群，其他点是噪声",
+			"x": -170,
+			"y": -75,
+			"width": 340,
+			"height": 150,
+			"color": "4"
+		},
+		{
+			"id": "clu",
+			"type": "text",
+			"text": "### [[聚类]]\n没有标准答案，把相似的分到一堆",
+			"x": -590,
+			"y": -395,
+			"width": 340,
+			"height": 150
+		},
+		{
+			"id": "uns",
+			"type": "text",
+			"text": "### [[无监督学习]]\n不给标签，只看数据本身",
+			"x": -1010,
+			"y": -395,
+			"width": 340,
+			"height": 150
+		},
+		{
+			"id": "km",
+			"type": "text",
+			"text": "### [[K均值聚类]]\n先定群数、只认圆团、每点必须归群",
+			"x": -1010,
+			"y": -75,
+			"width": 340,
+			"height": 150,
+			"color": "1"
+		},
+		{
+			"id": "ano",
+			"type": "text",
+			"text": "### [[异常检测]]\n找出和大多数不一样的少数",
+			"x": 250,
+			"y": -395,
+			"width": 340,
+			"height": 150,
+			"color": "5"
+		},
+		{
+			"id": "base",
+			"type": "text",
+			"text": "### [[基础比率忽视]]\n少见不等于违规，先看本来的比例",
+			"x": 670,
+			"y": -395,
+			"width": 340,
+			"height": 150,
+			"color": "5"
+		},
+		{
+			"id": "scale",
+			"type": "text",
+			"text": "### [[特征缩放]]\n算距离前先统一单位",
+			"x": -590,
+			"y": 245,
+			"width": 340,
+			"height": 150
+		},
+		{
+			"id": "dim",
+			"type": "text",
+			"text": "### [[维度灾难]]\n特征太多时远近失去区分力",
+			"x": -170,
+			"y": 305,
+			"width": 340,
+			"height": 150,
+			"color": "1"
+		},
+		{
+			"id": "emb",
+			"type": "text",
+			"text": "### [[向量嵌入]]\n文字图片变成数字串，意思近就离得近",
+			"x": 250,
+			"y": 245,
+			"width": 340,
+			"height": 150
+		},
+		{
+			"id": "hdb",
+			"type": "text",
+			"text": "### [[HDBSCAN]]\n在所有半径下挑最稳定的群，能同时认出疏密不一的群",
+			"x": 670,
+			"y": -75,
+			"width": 340,
+			"height": 150,
+			"color": "4"
+		},
+		{
+			"id": "art",
+			"type": "text",
+			"text": "### 本文\n[[2026-12-14-DBSCAN密度聚类能做什么]]",
+			"x": -170,
+			"y": -455,
+			"width": 340,
+			"height": 150,
+			"color": "3"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "center",
+			"toNode": "clu",
+			"label": "属于一种"
+		},
+		{
+			"id": "e1",
+			"fromNode": "clu",
+			"toNode": "uns",
+			"label": "属于"
+		},
+		{
+			"id": "e2",
+			"fromNode": "km",
+			"toNode": "center",
+			"label": "对比：要先定群数、不留噪声"
+		},
+		{
+			"id": "e3",
+			"fromNode": "center",
+			"toNode": "ano",
+			"label": "噪声点就是一种异常"
+		},
+		{
+			"id": "e4",
+			"fromNode": "ano",
+			"toNode": "base",
+			"label": "解读时提防"
+		},
+		{
+			"id": "e5",
+			"fromNode": "scale",
+			"toNode": "center",
+			"label": "用之前必须先做"
+		},
+		{
+			"id": "e6",
+			"fromNode": "dim",
+			"toNode": "center",
+			"label": "削弱它的效果"
+		},
+		{
+			"id": "e7",
+			"fromNode": "emb",
+			"toNode": "center",
+			"label": "把文字图片变成它能分的点"
+		},
+		{
+			"id": "e8",
+			"fromNode": "emb",
+			"toNode": "dim",
+			"label": "嵌入维度高，要留意"
+		},
+		{
+			"id": "e9",
+			"fromNode": "center",
+			"toNode": "hdb",
+			"label": "疏密不一时升级为"
+		},
+		{
+			"id": "e10",
+			"fromNode": "art",
+			"toNode": "center",
+			"label": "讲的就是它"
+		}
+	]
+}

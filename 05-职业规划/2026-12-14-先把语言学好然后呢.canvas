@@ -1,0 +1,259 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 先把语言学好\n方向站得住：两条路的瓶颈都是语言。缺的是止损标准、验收标准和时间账，以及看清两条路的时间窗口。",
+   "x": -230,
+   "y": 0,
+   "width": 460,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "job",
+   "type": "text",
+   "text": "### 明天这份工作\n先写硬线和软线；第一周、第一个月、第三个月各查一次；试用期提前三天可走",
+   "x": -800,
+   "y": -460,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "stop",
+   "type": "text",
+   "text": "### [[止损标准]]\n开始之前先写好退出条件",
+   "x": -800,
+   "y": -230,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "sunk",
+   "type": "text",
+   "text": "### [[沉没成本]]\n前面花掉的七个月不该决定留不留",
+   "x": -800,
+   "y": -60,
+   "width": 380,
+   "height": 130,
+   "color": "1"
+  },
+  {
+   "id": "commit",
+   "type": "text",
+   "text": "### [[承诺装置]]\n入职前写好标准，现在替以后做决定",
+   "x": -800,
+   "y": 110,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "lang",
+   "type": "text",
+   "text": "### 语言第一\n每周 8 到 12 小时，只够认真推进一门；台阶：N2、能面试的口语、雅思 4.5",
+   "x": -230,
+   "y": -430,
+   "width": 460,
+   "height": 170
+  },
+  {
+   "id": "deli",
+   "type": "text",
+   "text": "### [[刻意练习]]\n口语专挑做不好的场景练，要单独排时间",
+   "x": -230,
+   "y": -650,
+   "width": 460,
+   "height": 130
+  },
+  {
+   "id": "lazy",
+   "type": "text",
+   "text": "### [[生产性拖延]]\n改工具、调仓库挤掉真正的学习",
+   "x": 160,
+   "y": -650,
+   "width": 380,
+   "height": 130,
+   "color": "1"
+  },
+  {
+   "id": "trans",
+   "type": "text",
+   "text": "### [[可迁移能力]]\n语言和审核经验，换国家也带得走",
+   "x": 330,
+   "y": -430,
+   "width": 380,
+   "height": 150
+  },
+  {
+   "id": "jp",
+   "type": "text",
+   "text": "### 日本这条路\n没有年龄硬线；N2 后才真正打开；每月一小时看市场补上「先学再研究」的漏洞",
+   "x": 330,
+   "y": -200,
+   "width": 420,
+   "height": 180
+  },
+  {
+   "id": "cp",
+   "type": "text",
+   "text": "### [[关键路径]]\n日语是最长那条链，研究市场不在链上但能修正方向",
+   "x": 330,
+   "y": 20,
+   "width": 420,
+   "height": 150
+  },
+  {
+   "id": "au",
+   "type": "text",
+   "text": "### 澳洲打工度假 462\n递签时未满 31 岁、本科、雅思平均 4.5、5000 澳元；每年 5000 名额先抽签；二签三签 2027 年起也要抽",
+   "x": 330,
+   "y": 220,
+   "width": 460,
+   "height": 200,
+   "color": "6"
+  },
+  {
+   "id": "opt",
+   "type": "text",
+   "text": "### [[期权价值]]\n会过期的选项，保留成本低就值得留",
+   "x": -230,
+   "y": 300,
+   "width": 460,
+   "height": 140
+  },
+  {
+   "id": "bar",
+   "type": "text",
+   "text": "### [[杠铃策略]]\n大头给稳定工作加日语，小头给抽签",
+   "x": -230,
+   "y": 480,
+   "width": 460,
+   "height": 140
+  },
+  {
+   "id": "rev",
+   "type": "text",
+   "text": "### [[可逆决策与不可逆决策]]\n入职、投简历、报名抽签可逆；回家全职、真出发较难撤回",
+   "x": -800,
+   "y": 300,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "oc",
+   "type": "text",
+   "text": "### [[机会成本]]\n业余时间只有一份：语言和个人开发互相挤",
+   "x": -800,
+   "y": 510,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "ext",
+   "type": "text",
+   "text": "### [[外部视角]]\n时代的难处是一代人的处境，不全是你的错",
+   "x": 330,
+   "y": 480,
+   "width": 420,
+   "height": 140
+  }
+ ],
+ "edges": [
+  {
+   "id": "center-job",
+   "fromNode": "center",
+   "toNode": "job",
+   "label": "第一件事"
+  },
+  {
+   "id": "job-stop",
+   "fromNode": "job",
+   "toNode": "stop",
+   "label": "具体做法"
+  },
+  {
+   "id": "stop-sunk",
+   "fromNode": "stop",
+   "toNode": "sunk",
+   "label": "对付"
+  },
+  {
+   "id": "stop-commit",
+   "fromNode": "stop",
+   "toNode": "commit",
+   "label": "属于"
+  },
+  {
+   "id": "center-lang",
+   "fromNode": "center",
+   "toNode": "lang",
+   "label": "主线"
+  },
+  {
+   "id": "lang-deli",
+   "fromNode": "lang",
+   "toNode": "deli",
+   "label": "口语靠"
+  },
+  {
+   "id": "lazy-lang",
+   "fromNode": "lazy",
+   "toNode": "lang",
+   "label": "会挤掉"
+  },
+  {
+   "id": "lang-trans",
+   "fromNode": "lang",
+   "toNode": "trans",
+   "label": "属于"
+  },
+  {
+   "id": "center-jp",
+   "fromNode": "center",
+   "toNode": "jp",
+   "label": "路线一"
+  },
+  {
+   "id": "jp-cp",
+   "fromNode": "jp",
+   "toNode": "cp",
+   "label": "日语是"
+  },
+  {
+   "id": "center-au",
+   "fromNode": "center",
+   "toNode": "au",
+   "label": "路线二"
+  },
+  {
+   "id": "au-opt",
+   "fromNode": "au",
+   "toNode": "opt",
+   "label": "本质是"
+  },
+  {
+   "id": "opt-bar",
+   "fromNode": "opt",
+   "toNode": "bar",
+   "label": "用法"
+  },
+  {
+   "id": "job-rev",
+   "fromNode": "job",
+   "toNode": "rev",
+   "label": "入职属于可逆"
+  },
+  {
+   "id": "lang-oc",
+   "fromNode": "lang",
+   "toNode": "oc",
+   "label": "时间的"
+  },
+  {
+   "id": "center-ext",
+   "fromNode": "center",
+   "toNode": "ext",
+   "label": "看待时代"
+  }
+ ]
+}

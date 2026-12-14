@@ -1,0 +1,348 @@
+{
+	"nodes": [
+		{
+			"id": "center",
+			"type": "text",
+			"text": "## 勤奋的回避\n每到分岔口，都选了反馈快、可控、舒服的那条路，绕开了让招聘市场打分的那条路",
+			"x": 0,
+			"y": 0,
+			"width": 420,
+			"height": 190,
+			"color": "4"
+		},
+		{
+			"id": "loss",
+			"type": "text",
+			"text": "### 损失厌恶 + 心理账户\n失去 12000 元的痛，大过多赚一份工资的好；失业金被记在「应得」账户里",
+			"x": -900,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "opp",
+			"type": "text",
+			"text": "### 机会成本\n等待的代价看不见：简历空档、晚知道真实反馈、市场变冷",
+			"x": -900,
+			"y": -200,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "ui",
+			"type": "text",
+			"text": "### 失业金到期效应\n很多人等到快领完才动，但领完时离开系统的人，多数并没开始新工作",
+			"x": -900,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "trial",
+			"type": "text",
+			"text": "### 试水不等于入职\n投简历、面试都不会停失业金，只有入职才会",
+			"x": -450,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "proc",
+			"type": "text",
+			"text": "### 生产性拖延\n用困难但有趣、反馈快的事（做 AI 项目、读文档），挡住更可怕的事",
+			"x": 450,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "vanity",
+			"type": "text",
+			"text": "### 虚荣指标\ntoken 用量、套餐价格：好看好数，和招聘方要的产出无关",
+			"x": 900,
+			"y": -200,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "conf",
+			"type": "text",
+			"text": "### 确认偏差\n喜欢 AI → 关注 AI 账号 → 算法推更多 → 更相信会用 AI 很值钱",
+			"x": 900,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "signal",
+			"type": "text",
+			"text": "### 信号理论\n招聘方只能看难以伪造、且和业务结果相关的信号",
+			"x": 900,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "project",
+			"type": "text",
+			"text": "### 日淘项目\n商业化很难；讲成「评测与质检」的故事，对审核、质检、评测类岗位是强信号",
+			"x": 450,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "outcome",
+			"type": "text",
+			"text": "### 结果偏差\n九月受伤是坏运气，别把它算成决定的错",
+			"x": -900,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "path",
+			"type": "text",
+			"text": "### 关键路径\n所有求职动作压在最后一个月，任何意外都让计划整个落空",
+			"x": -450,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "cert",
+			"type": "text",
+			"text": "### 必要条件与充分条件\n证是上岗的必要条件，不是有人要你的充分条件；缺的是岗位",
+			"x": 0,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "present",
+			"type": "text",
+			"text": "### 现在偏差\n一局游戏马上有输赢，投简历几周才有回音，而且多是负面",
+			"x": 0,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "commit",
+			"type": "text",
+			"text": "### 承诺装置\n先做一个会被打分的小动作，再开游戏；给自己外部截止日",
+			"x": 0,
+			"y": 760,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "vague",
+			"type": "text",
+			"text": "### 模糊的问题\n「要不要当网络工程师」只能换来对谁都适用的回答，于是不了了之",
+			"x": 450,
+			"y": -200,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "template",
+			"type": "text",
+			"text": "### 带处境的问法\n写清处境、要求 AI 反驳、设计两周内的小实验、存进 folio",
+			"x": 450,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "smoke",
+			"type": "text",
+			"text": "### 冒烟测试\n想商业化，先用介绍页看有没有人愿意付出真实代价",
+			"x": 450,
+			"y": 760,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "probe",
+			"type": "text",
+			"text": "### 碰现实的日期\n每个计划都写下：最晚哪天拿到第一个外界反馈",
+			"x": -450,
+			"y": 760,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		}
+	],
+	"edges": [
+		{
+			"id": "e1",
+			"fromNode": "loss",
+			"fromSide": "right",
+			"toNode": "trial",
+			"toSide": "left",
+			"label": "让人把试水当成入职"
+		},
+		{
+			"id": "e2",
+			"fromNode": "opp",
+			"fromSide": "top",
+			"toNode": "loss",
+			"toSide": "bottom",
+			"label": "被忽略，因为看不见"
+		},
+		{
+			"id": "e3",
+			"fromNode": "ui",
+			"fromSide": "top",
+			"toNode": "opp",
+			"toSide": "bottom",
+			"label": "放大等待的代价"
+		},
+		{
+			"id": "e4",
+			"fromNode": "trial",
+			"fromSide": "bottom",
+			"toNode": "center",
+			"toSide": "left",
+			"label": "被绕开"
+		},
+		{
+			"id": "e5",
+			"fromNode": "proc",
+			"fromSide": "bottom",
+			"toNode": "center",
+			"toSide": "right",
+			"label": "最体面的一种"
+		},
+		{
+			"id": "e6",
+			"fromNode": "vanity",
+			"fromSide": "top",
+			"toNode": "proc",
+			"toSide": "right",
+			"label": "让忙碌显得有价值"
+		},
+		{
+			"id": "e7",
+			"fromNode": "conf",
+			"fromSide": "top",
+			"toNode": "vanity",
+			"toSide": "bottom",
+			"label": "放大"
+		},
+		{
+			"id": "e8",
+			"fromNode": "vanity",
+			"fromSide": "bottom",
+			"toNode": "signal",
+			"toSide": "top",
+			"label": "对比：不是信号"
+		},
+		{
+			"id": "e9",
+			"fromNode": "signal",
+			"fromSide": "left",
+			"toNode": "project",
+			"toSide": "right",
+			"label": "换个讲法就能成为"
+		},
+		{
+			"id": "e10",
+			"fromNode": "outcome",
+			"fromSide": "right",
+			"toNode": "path",
+			"toSide": "left",
+			"label": "拆开看：运气 vs 计划"
+		},
+		{
+			"id": "e11",
+			"fromNode": "path",
+			"fromSide": "top",
+			"toNode": "center",
+			"toSide": "left",
+			"label": "放大了意外的损失"
+		},
+		{
+			"id": "e12",
+			"fromNode": "cert",
+			"fromSide": "bottom",
+			"toNode": "center",
+			"toSide": "top",
+			"label": "用可控的难题代替不可控的"
+		},
+		{
+			"id": "e13",
+			"fromNode": "present",
+			"fromSide": "top",
+			"toNode": "center",
+			"toSide": "bottom",
+			"label": "游戏和 AI 赢在这里"
+		},
+		{
+			"id": "e14",
+			"fromNode": "vague",
+			"fromSide": "left",
+			"toNode": "center",
+			"toSide": "right",
+			"label": "在 AI 面前的同一个动作"
+		},
+		{
+			"id": "e15",
+			"fromNode": "template",
+			"fromSide": "top",
+			"toNode": "vague",
+			"toSide": "bottom",
+			"label": "解法"
+		},
+		{
+			"id": "e16",
+			"fromNode": "commit",
+			"fromSide": "top",
+			"toNode": "present",
+			"toSide": "bottom",
+			"label": "对付"
+		},
+		{
+			"id": "e17",
+			"fromNode": "smoke",
+			"fromSide": "top",
+			"toNode": "project",
+			"toSide": "bottom",
+			"label": "检验商业化"
+		},
+		{
+			"id": "e18",
+			"fromNode": "probe",
+			"fromSide": "top",
+			"toNode": "path",
+			"toSide": "bottom",
+			"label": "给计划加余量"
+		},
+		{
+			"id": "e19",
+			"fromNode": "probe",
+			"fromSide": "top",
+			"toNode": "trial",
+			"toSide": "bottom",
+			"label": "落地方式"
+		}
+	]
+}

@@ -1,0 +1,288 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 不找中介也走得通\n白领签证的每一步都有公开流程：找工作靠自己，COE 雇主免费申请，签证走大使馆指定代办。真正的大头是落地成本。",
+   "x": -230,
+   "y": 0,
+   "width": 460,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "fee",
+   "type": "text",
+   "text": "### [[求职者手续费禁止]]\n日本持牌人才公司原则上不能向求职者收钱；向你收大钱的，多半不是日本那一端",
+   "x": -760,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "agency",
+   "type": "text",
+   "text": "### 中介有用的窄地方\n特定技能送出机构、只收中介申请的语校；红旗：包录用、先交全款、说不清雇主",
+   "x": -760,
+   "y": -200,
+   "width": 380,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "coe",
+   "type": "text",
+   "text": "### [[在留资格认定证明书]]\n雇主向入管申请，免费，一到三个月，有效期 3 个月",
+   "x": -760,
+   "y": 40,
+   "width": 380,
+   "height": 150
+  },
+  {
+   "id": "visa",
+   "type": "text",
+   "text": "### [[技人国签证]]\n白领岗位的主线签证，要学历和业务对口",
+   "x": -760,
+   "y": 240,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "ssw",
+   "type": "text",
+   "text": "### [[特定技能签证]]\n门槛低、行业窄，常靠送出机构",
+   "x": -760,
+   "y": 430,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "cost",
+   "type": "text",
+   "text": "### 算一笔账\n自己去东京约 3 到 5 万元，九成是房子和第一份工资前的生活费",
+   "x": -230,
+   "y": -300,
+   "width": 460,
+   "height": 150
+  },
+  {
+   "id": "gov",
+   "type": "text",
+   "text": "### 政府和公共部门\n国家公务员要日本国籍；地方公务员有缝但很窄",
+   "x": 320,
+   "y": -420,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "nat",
+   "type": "text",
+   "text": "### [[国籍条项]]\n「当然的法理」把公权力行使类岗位留给日本国籍者",
+   "x": 820,
+   "y": -520,
+   "width": 380,
+   "height": 160
+  },
+  {
+   "id": "kaikei",
+   "type": "text",
+   "text": "### [[会计年度任用职员]]\n自治体的一年期非常勤岗位，部分国籍不问",
+   "x": 820,
+   "y": -300,
+   "width": 380,
+   "height": 150
+  },
+  {
+   "id": "jet",
+   "type": "text",
+   "text": "### [[JET项目]]\n总务省、外务省、文科省和 CLAIR 合办，1987 年开始",
+   "x": 320,
+   "y": -160,
+   "width": 380,
+   "height": 150,
+   "color": "5"
+  },
+  {
+   "id": "cir",
+   "type": "text",
+   "text": "### [[国际交流员]]\n给外国人开的政府岗位：特别职地方公务员、技人国签证；2027 年度中国区 8 个名额、要 N1",
+   "x": 320,
+   "y": 60,
+   "width": 380,
+   "height": 180,
+   "color": "5"
+  },
+  {
+   "id": "critical",
+   "type": "text",
+   "text": "### [[关键路径]]\n决定总时间的只有日语这条链：N3 → N2 → 能面试 → N1",
+   "x": -230,
+   "y": 320,
+   "width": 460,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "rev",
+   "type": "text",
+   "text": "### [[可逆决策与不可逆决策]]\n投简历、考试、准备材料快做；交大钱、辞职、读语校慢做",
+   "x": 320,
+   "y": 320,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "smoke",
+   "type": "text",
+   "text": "### [[冒烟测试]]\n50 条岗位调查表、国内对日岗位试水",
+   "x": 820,
+   "y": 240,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "nec",
+   "type": "text",
+   "text": "### [[必要条件与充分条件]]\nN1 是 JET 的门票，不是录用理由",
+   "x": 820,
+   "y": 440,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "outside",
+   "type": "text",
+   "text": "### [[外部视角]]\n先看一群类似的人走到哪，再看自己",
+   "x": 320,
+   "y": 560,
+   "width": 380,
+   "height": 140
+  },
+  {
+   "id": "prev",
+   "type": "text",
+   "text": "### 上一篇\n[[2026-12-13-只靠日语能在日本找到工作吗]]：「政府合作项目」是东京都和认证送出机构的合作，不是政府雇人",
+   "x": -230,
+   "y": 560,
+   "width": 460,
+   "height": 170,
+   "color": "2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "fee-center",
+   "fromNode": "fee",
+   "toNode": "center",
+   "label": "所以不必交中介费"
+  },
+  {
+   "id": "agency-fee",
+   "fromNode": "agency",
+   "toNode": "fee",
+   "label": "例外"
+  },
+  {
+   "id": "coe-center",
+   "fromNode": "coe",
+   "toNode": "center",
+   "label": "雇主办，免费"
+  },
+  {
+   "id": "visa-coe",
+   "fromNode": "visa",
+   "toNode": "coe",
+   "label": "COE 对应的资格"
+  },
+  {
+   "id": "ssw-agency",
+   "fromNode": "ssw",
+   "toNode": "agency",
+   "label": "中介真正有用处"
+  },
+  {
+   "id": "cost-center",
+   "fromNode": "cost",
+   "toNode": "center",
+   "label": "钱真正花在这里"
+  },
+  {
+   "id": "gov-center",
+   "fromNode": "gov",
+   "toNode": "center",
+   "label": "你最想走的方向"
+  },
+  {
+   "id": "nat-gov",
+   "fromNode": "nat",
+   "toNode": "gov",
+   "label": "挡住大部分公务员岗位"
+  },
+  {
+   "id": "kaikei-gov",
+   "fromNode": "kaikei",
+   "toNode": "gov",
+   "label": "地方上的缝"
+  },
+  {
+   "id": "jet-gov",
+   "fromNode": "jet",
+   "toNode": "gov",
+   "label": "专门给外国人开的门"
+  },
+  {
+   "id": "cir-jet",
+   "fromNode": "cir",
+   "toNode": "jet",
+   "label": "其中对口你的岗位"
+  },
+  {
+   "id": "cir-visa",
+   "fromNode": "cir",
+   "toNode": "visa",
+   "label": "持这个签证"
+  },
+  {
+   "id": "critical-center",
+   "fromNode": "critical",
+   "toNode": "center",
+   "label": "决定什么时候出发"
+  },
+  {
+   "id": "critical-cir",
+   "fromNode": "critical",
+   "toNode": "cir",
+   "label": "N1 卡住 JET"
+  },
+  {
+   "id": "rev-critical",
+   "fromNode": "rev",
+   "toNode": "critical",
+   "label": "其他事并行做"
+  },
+  {
+   "id": "smoke-rev",
+   "fromNode": "smoke",
+   "toNode": "rev",
+   "label": "便宜的可逆试探"
+  },
+  {
+   "id": "nec-cir",
+   "fromNode": "nec",
+   "toNode": "cir",
+   "label": "证书只是门槛"
+  },
+  {
+   "id": "outside-rev",
+   "fromNode": "outside",
+   "toNode": "rev",
+   "label": "帮你判断"
+  },
+  {
+   "id": "prev-center",
+   "fromNode": "prev",
+   "toNode": "center",
+   "label": "在它基础上往下走"
+  }
+ ]
+}

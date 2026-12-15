@@ -1,0 +1,192 @@
+{
+	"nodes": [
+		{
+			"id": "center",
+			"type": "text",
+			"text": "## 入职第一天就哭了\n负荷很重，加上终于安全时松了手；不是脆弱的证据",
+			"x": 0,
+			"y": 0,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "ref",
+			"type": "text",
+			"text": "### 参照点\n拿适应好的青岛第三年，比这里的第一天",
+			"x": -900,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "adapt",
+			"type": "text",
+			"text": "### 享乐适应\n新环境的不舒服通常随熟悉变淡，第一天最不准",
+			"x": -900,
+			"y": -200,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "home",
+			"type": "text",
+			"text": "### 思乡\n离开熟人和熟地方后的强烈想念，头几周最常见",
+			"x": -900,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "res",
+			"type": "text",
+			"text": "### 心理韧性\n难受但还在运转：干完一天、开口问下班、不冲动辞职",
+			"x": -450,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "emo",
+			"type": "text",
+			"text": "### 情绪推理\n「我感觉很糟」被当成「我很弱」的证据",
+			"x": 450,
+			"y": -520,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "attr",
+			"type": "text",
+			"text": "### 特质归因与情境归因\n处境压人，却算成我这个人不行",
+			"x": 900,
+			"y": -200,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "plur",
+			"type": "text",
+			"text": "### 多数无知\n没人问下班，可能是每个人都在等别人先开口",
+			"x": 900,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "fore",
+			"type": "text",
+			"text": "### 情感预测偏差\n用今晚的感受预测出国后的自己，多半偏重",
+			"x": 450,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "stop",
+			"type": "text",
+			"text": "### 止损标准\n上一篇的硬线软线，加今天的新事实",
+			"x": -450,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "loss",
+			"type": "text",
+			"text": "### 损失厌恶 + 沉没成本\n别让 300 块替你做决定",
+			"x": -900,
+			"y": 440,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "plan",
+			"type": "text",
+			"text": "### 15 到 20 天观察期\n每天记事实和两个分，四个检查点，决定日你来选",
+			"x": 0,
+			"y": 760,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "ref",
+			"toNode": "center",
+			"label": "放大落差"
+		},
+		{
+			"id": "e1",
+			"fromNode": "adapt",
+			"toNode": "ref",
+			"label": "说明比较不公平"
+		},
+		{
+			"id": "e2",
+			"fromNode": "home",
+			"toNode": "center",
+			"label": "加重"
+		},
+		{
+			"id": "e3",
+			"fromNode": "res",
+			"toNode": "center",
+			"label": "今天其实是"
+		},
+		{
+			"id": "e4",
+			"fromNode": "emo",
+			"toNode": "center",
+			"label": "产生「我太脆弱」"
+		},
+		{
+			"id": "e5",
+			"fromNode": "attr",
+			"toNode": "emo",
+			"label": "一起出现"
+		},
+		{
+			"id": "e6",
+			"fromNode": "plur",
+			"toNode": "attr",
+			"label": "让人误以为只有自己不行"
+		},
+		{
+			"id": "e7",
+			"fromNode": "fore",
+			"toNode": "center",
+			"label": "对出国的过度推断"
+		},
+		{
+			"id": "e8",
+			"fromNode": "stop",
+			"toNode": "plan",
+			"label": "提供判断标准"
+		},
+		{
+			"id": "e9",
+			"fromNode": "loss",
+			"toNode": "plan",
+			"label": "提醒别被小数字绑住"
+		},
+		{
+			"id": "e10",
+			"fromNode": "center",
+			"toNode": "plan",
+			"label": "交给事实判断"
+		}
+	]
+}

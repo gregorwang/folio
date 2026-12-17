@@ -1,0 +1,273 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 证 + 缺人的行业 + 换地方\n一条路能不能走出来，看证能不能换到岗位、行业缺不缺人、外地或外国人进不进得去",
+   "x": -200,
+   "y": 0,
+   "width": 440,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "zg",
+   "type": "text",
+   "text": "### [[证岗转换率]]\n拿到证的人里，有多大比例能靠它找到对应的工作",
+   "x": -760,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "zr",
+   "type": "text",
+   "text": "### [[准入类资格与水平评价类资格]]\n没有就不能干，还是只证明水平",
+   "x": -760,
+   "y": -200,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "xh",
+   "type": "text",
+   "text": "### [[信号理论]]\n证书让雇主相信你，但持证人太多就不值钱",
+   "x": -760,
+   "y": 20,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "qr",
+   "type": "text",
+   "text": "### [[有效求人倍率]]\n一个求职者对应几个岗位，看行业缺不缺人",
+   "x": -200,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "cp",
+   "type": "text",
+   "text": "### [[结构性错配]]\n有人没工作、有工作没人：电商审核挤，照护缺人",
+   "x": -200,
+   "y": -640,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "rk",
+   "type": "text",
+   "text": "### [[资格认可]]\n外国资格拿到另一国对照：德国认护理学历，多数国家要本国执照",
+   "x": 360,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "js",
+   "type": "text",
+   "text": "### [[接收上限]]\n名额和抽签：澳洲打工度假中国每年 5000",
+   "x": 360,
+   "y": -200,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "bb",
+   "type": "text",
+   "text": "### [[必要条件与充分条件]]\n语言和年龄是必要条件，够了也不保证录用",
+   "x": 360,
+   "y": 20,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "cn",
+   "type": "text",
+   "text": "### 国内\n养老、医疗护理员、托育真缺人；工资多在 3000–7000，流失高，养老服务师刚设立",
+   "x": -200,
+   "y": 300,
+   "width": 440,
+   "height": 170,
+   "color": "3"
+  },
+  {
+   "id": "ab",
+   "type": "text",
+   "text": "### 日本以外\n开着：德国、澳洲、新西兰、爱尔兰、香港\n关着：加拿大暂停、英国关闭、台湾不开放、韩国要先读书",
+   "x": 360,
+   "y": 300,
+   "width": 440,
+   "height": 190,
+   "color": "3"
+  },
+  {
+   "id": "gl",
+   "type": "text",
+   "text": "### [[杠铃策略]]\n一稳一赌：国内照护工作加一门语言",
+   "x": -200,
+   "y": 580,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "kq",
+   "type": "text",
+   "text": "### [[可迁移能力]]\n照护经验能带去澳洲、新西兰、日本的面试",
+   "x": -760,
+   "y": 580,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "jh",
+   "type": "text",
+   "text": "### [[机会成本]]\n三门语言只能主攻一门，选德语就少了日语的时间",
+   "x": 360,
+   "y": 580,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "gj",
+   "type": "text",
+   "text": "### [[关键路径]]\n年龄线、抽签日期、考试报名，卡住时间的那一步",
+   "x": -760,
+   "y": 300,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "kn",
+   "type": "text",
+   "text": "### [[可逆决策与不可逆决策]]\n国内找份照护工作可退回；出国和换语言更难退回",
+   "x": -760,
+   "y": 800,
+   "width": 380,
+   "height": 170
+  }
+ ],
+ "edges": [
+  {
+   "id": "zg-center",
+   "fromNode": "zg",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "第一样"
+  },
+  {
+   "id": "zr-zg",
+   "fromNode": "zr",
+   "fromSide": "bottom",
+   "toNode": "zg",
+   "toSide": "top",
+   "label": "决定证是不是门槛"
+  },
+  {
+   "id": "xh-zg",
+   "fromNode": "xh",
+   "fromSide": "top",
+   "toNode": "zg",
+   "toSide": "bottom",
+   "label": "持证人多就稀释"
+  },
+  {
+   "id": "qr-center",
+   "fromNode": "qr",
+   "fromSide": "bottom",
+   "toNode": "center",
+   "toSide": "top",
+   "label": "第二样"
+  },
+  {
+   "id": "cp-qr",
+   "fromNode": "cp",
+   "fromSide": "bottom",
+   "toNode": "qr",
+   "toSide": "top",
+   "label": "缺人出在哪"
+  },
+  {
+   "id": "rk-center",
+   "fromNode": "rk",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "第三样：海外认不认"
+  },
+  {
+   "id": "js-rk",
+   "fromNode": "js",
+   "fromSide": "top",
+   "toNode": "rk",
+   "toSide": "bottom",
+   "label": "名额卡人"
+  },
+  {
+   "id": "bb-js",
+   "fromNode": "bb",
+   "fromSide": "top",
+   "toNode": "js",
+   "toSide": "bottom",
+   "label": "够门槛不等于录用"
+  },
+  {
+   "id": "center-cn",
+   "fromNode": "center",
+   "fromSide": "bottom",
+   "toNode": "cn",
+   "toSide": "top",
+   "label": "量国内"
+  },
+  {
+   "id": "center-ab",
+   "fromNode": "center",
+   "fromSide": "right",
+   "toNode": "ab",
+   "toSide": "top",
+   "label": "量海外"
+  },
+  {
+   "id": "cn-gl",
+   "fromNode": "cn",
+   "fromSide": "bottom",
+   "toNode": "gl",
+   "toSide": "top",
+   "label": "稳的一头"
+  },
+  {
+   "id": "ab-jh",
+   "fromNode": "ab",
+   "fromSide": "bottom",
+   "toNode": "jh",
+   "toSide": "top",
+   "label": "选哪门语言"
+  },
+  {
+   "id": "gl-kq",
+   "fromNode": "gl",
+   "fromSide": "left",
+   "toNode": "kq",
+   "toSide": "right",
+   "label": "攒能带走的经验"
+  },
+  {
+   "id": "gj-cn",
+   "fromNode": "gj",
+   "fromSide": "right",
+   "toNode": "cn",
+   "toSide": "left",
+   "label": "时效"
+  },
+  {
+   "id": "kq-kn",
+   "fromNode": "kq",
+   "fromSide": "bottom",
+   "toNode": "kn",
+   "toSide": "top",
+   "label": "先做可退回的"
+  }
+ ]
+}

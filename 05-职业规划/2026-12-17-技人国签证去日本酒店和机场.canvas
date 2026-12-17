@@ -1,0 +1,187 @@
+{
+	"nodes": [
+		{
+			"id": "c",
+			"type": "text",
+			"text": "### [[技人国签证]]\n大学毕业可申请；看工作内容、学历关联、工资",
+			"x": 0,
+			"y": 0,
+			"width": 340,
+			"height": 140,
+			"color": "4"
+		},
+		{
+			"id": "gj",
+			"type": "text",
+			"text": "### [[国际业务]]\n翻译通译：大学毕业免 3 年经验；要真实外语业务量",
+			"x": -500,
+			"y": -260,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "dc",
+			"type": "text",
+			"text": "### [[单纯劳动]]\n清扫、配膳、搬行李不能作为主业",
+			"x": 500,
+			"y": -260,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "lb",
+			"type": "text",
+			"text": "### [[入管企业类别]]\n第 3、4 类的对人语言岗 2026 年起要 B2 证明",
+			"x": -500,
+			"y": 260,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "sg",
+			"type": "text",
+			"text": "### [[特定技能签证]]\n宿泊、航空：N4 加考试，可以做体力活",
+			"x": 500,
+			"y": 260,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "dq",
+			"type": "text",
+			"text": "### [[短期滞在]]\n可以去日本考特定技能考试和面试",
+			"x": 900,
+			"y": 0,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "coe",
+			"type": "text",
+			"text": "### [[在留资格认定证明书]]\n拿到内定后雇主申请，回国等",
+			"x": 900,
+			"y": 520,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "sx",
+			"type": "text",
+			"text": "### [[接收上限]]\n宿泊 1.48 万、航空 4,900，比介护小得多",
+			"x": 500,
+			"y": 620,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "by",
+			"type": "text",
+			"text": "### [[必要条件与充分条件]]\n签证条件满足只是必要；录用才是关键",
+			"x": -500,
+			"y": 620,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "jc",
+			"type": "text",
+			"text": "### [[基础比率忽视]]\n中国游客 2026 年少一半多，中文岗位需求跟着变",
+			"x": -900,
+			"y": 0,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "gl",
+			"type": "text",
+			"text": "### [[关键路径]]\n技人国酒店路线卡在日语 N2",
+			"x": 0,
+			"y": 620,
+			"width": 340,
+			"height": 140
+		},
+		{
+			"id": "kn",
+			"type": "text",
+			"text": "### [[可逆决策与不可逆决策]]\n考试和语言可以并行，不必二选一",
+			"x": 0,
+			"y": -560,
+			"width": 340,
+			"height": 140
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "gj",
+			"toNode": "c",
+			"label": "技人国里的一类"
+		},
+		{
+			"id": "e1",
+			"fromNode": "dc",
+			"toNode": "c",
+			"label": "不能作为主业"
+		},
+		{
+			"id": "e2",
+			"fromNode": "lb",
+			"toNode": "c",
+			"label": "决定材料和语言证明"
+		},
+		{
+			"id": "e3",
+			"fromNode": "dc",
+			"toNode": "sg",
+			"label": "这类活走特定技能"
+		},
+		{
+			"id": "e4",
+			"fromNode": "dq",
+			"toNode": "sg",
+			"label": "短期签证去考"
+		},
+		{
+			"id": "e5",
+			"fromNode": "sg",
+			"toNode": "coe",
+			"label": "考过后申请"
+		},
+		{
+			"id": "e6",
+			"fromNode": "sx",
+			"toNode": "sg",
+			"label": "名额"
+		},
+		{
+			"id": "e7",
+			"fromNode": "by",
+			"toNode": "c",
+			"label": "过了签证关还要被录用"
+		},
+		{
+			"id": "e8",
+			"fromNode": "jc",
+			"toNode": "gj",
+			"label": "影响业务量"
+		},
+		{
+			"id": "e9",
+			"fromNode": "gl",
+			"toNode": "c",
+			"label": "钥匙是 N2"
+		},
+		{
+			"id": "e10",
+			"fromNode": "kn",
+			"toNode": "sg",
+			"label": "并行准备"
+		},
+		{
+			"id": "e11",
+			"fromNode": "kn",
+			"toNode": "c",
+			"label": "并行准备"
+		}
+	]
+}

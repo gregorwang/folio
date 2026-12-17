@@ -1,0 +1,240 @@
+{
+	"nodes": [
+		{
+			"id": "center",
+			"type": "text",
+			"text": "## 日本就职冰河期\n1993–2004 年毕业的一代：一次衰退在只给一次机会的制度里被放大成三十年",
+			"x": 0,
+			"y": 0,
+			"width": 380,
+			"height": 170,
+			"color": "4"
+		},
+		{
+			"id": "bubble",
+			"type": "text",
+			"text": "### 泡沫破裂与金融危机\n1990 股地价崩盘，1997–98 银行倒闭",
+			"x": -900,
+			"y": -560,
+			"width": 380,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "bsr",
+			"type": "text",
+			"text": "### 资产负债表衰退\n企业专心还债、不扩张不招人",
+			"x": -450,
+			"y": -560,
+			"width": 380,
+			"height": 170,
+			"color": "1"
+		},
+		{
+			"id": "shinsotsu",
+			"type": "text",
+			"text": "### 新卒一括采用\n只认当年应届，错过很难补",
+			"x": -900,
+			"y": -220,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "dual",
+			"type": "text",
+			"text": "### 劳动力市场二元结构\n保护里面的人，调整压给门外的人",
+			"x": -900,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "hiseiki",
+			"type": "text",
+			"text": "### 非正规雇用\n派遣放开，比例从 20% 升到 38%",
+			"x": -900,
+			"y": 460,
+			"width": 380,
+			"height": 170,
+			"color": "2"
+		},
+		{
+			"id": "scar",
+			"type": "text",
+			"text": "### 疤痕效应\n日本低学历男性十二年收入不淡",
+			"x": 450,
+			"y": -560,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "cohort",
+			"type": "text",
+			"text": "### 世代效应\n2000 届求人倍率 0.99，2008 届 2.14",
+			"x": 900,
+			"y": -220,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "hyst",
+			"type": "text",
+			"text": "### 迟滞效应\n2010 年代缺人，这代人已过年龄",
+			"x": 900,
+			"y": 120,
+			"width": 380,
+			"height": 170,
+			"color": "5"
+		},
+		{
+			"id": "china",
+			"type": "text",
+			"text": "### 今天的中国\n楼市债务通缩相似；收入、户籍、人口、雇佣制度不同",
+			"x": 450,
+			"y": 460,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "ai",
+			"type": "text",
+			"text": "### 自动化与增强\nAI 先少招入门新人；替代型风险高",
+			"x": 900,
+			"y": 460,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "engels",
+			"type": "text",
+			"text": "### 恩格斯停顿\n技术红利可能要一两代人才传到工人",
+			"x": 900,
+			"y": 800,
+			"width": 380,
+			"height": 170,
+			"color": "3"
+		},
+		{
+			"id": "lessons",
+			"type": "text",
+			"text": "### 给个人的启示\n越早换道、去缺人处、拿认可的证、愿意流动、不等政策",
+			"x": 0,
+			"y": 800,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "kaigo",
+			"type": "text",
+			"text": "### 介护\n2000 年起岗位从 55 万到 210 万以上，有资格阶梯，AI 难替代",
+			"x": -450,
+			"y": 800,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		},
+		{
+			"id": "surv",
+			"type": "text",
+			"text": "### 幸存者偏差\n走出来的故事多，失败者少有人讲",
+			"x": -900,
+			"y": 800,
+			"width": 380,
+			"height": 170,
+			"color": "6"
+		}
+	],
+	"edges": [
+		{
+			"id": "bubble-bsr",
+			"fromNode": "bubble",
+			"toNode": "bsr",
+			"label": "导致"
+		},
+		{
+			"id": "bsr-center",
+			"fromNode": "bsr",
+			"toNode": "center",
+			"label": "企业停招"
+		},
+		{
+			"id": "shinsotsu-center",
+			"fromNode": "shinsotsu",
+			"toNode": "center",
+			"label": "放大"
+		},
+		{
+			"id": "dual-center",
+			"fromNode": "dual",
+			"toNode": "center",
+			"label": "放大"
+		},
+		{
+			"id": "hiseiki-dual",
+			"fromNode": "hiseiki",
+			"toNode": "dual",
+			"label": "属于外层"
+		},
+		{
+			"id": "center-scar",
+			"fromNode": "center",
+			"toNode": "scar",
+			"label": "造成"
+		},
+		{
+			"id": "center-cohort",
+			"fromNode": "center",
+			"toNode": "cohort",
+			"label": "表现为"
+		},
+		{
+			"id": "scar-hyst",
+			"fromNode": "scar",
+			"toNode": "hyst",
+			"label": "叠加成"
+		},
+		{
+			"id": "center-china",
+			"fromNode": "center",
+			"toNode": "china",
+			"label": "对照"
+		},
+		{
+			"id": "china-ai",
+			"fromNode": "china",
+			"toNode": "ai",
+			"label": "新变量"
+		},
+		{
+			"id": "ai-engels",
+			"fromNode": "ai",
+			"toNode": "engels",
+			"label": "历史类比"
+		},
+		{
+			"id": "center-lessons",
+			"fromNode": "center",
+			"toNode": "lessons",
+			"label": "引出"
+		},
+		{
+			"id": "lessons-kaigo",
+			"fromNode": "lessons",
+			"toNode": "kaigo",
+			"label": "一个例子"
+		},
+		{
+			"id": "lessons-surv",
+			"fromNode": "lessons",
+			"toNode": "surv",
+			"label": "要警惕"
+		}
+	]
+}

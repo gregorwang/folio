@@ -1,0 +1,167 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "text": "## 护理专业去日本做介护\n特定技能 1 号介护：两门介护考试加 N4 或 JFT-Basic。日本国内每月考，短期签证能考，不用去越南；考完回国等 COE。",
+   "x": -260,
+   "y": 0,
+   "width": 520,
+   "height": 220,
+   "color": "4",
+   "type": "text"
+  },
+  {
+   "id": "ssw",
+   "text": "### [[特定技能签证]]\n最直接的介护入口，不看学历和护士证，最长 5 年",
+   "x": -820,
+   "y": -440,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "short",
+   "text": "### [[短期滞在]]\n能在日本考试和面试，但原则上不能就地改成特定技能",
+   "x": -820,
+   "y": -230,
+   "width": 400,
+   "height": 160,
+   "type": "text"
+  },
+  {
+   "id": "coe",
+   "text": "### [[在留资格认定证明书]]\n拿到内定后由雇主申请，你在国内等，再入境",
+   "x": -820,
+   "y": -10,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "cap",
+   "text": "### [[接收上限]]\n介护刚提高到 146,900 人；外食业已因上限暂停接收",
+   "x": -820,
+   "y": 200,
+   "width": 400,
+   "height": 150,
+   "color": "1",
+   "type": "text"
+  },
+  {
+   "id": "kfs",
+   "text": "### [[介护福祉士]]\n5 年内要跨过的坎；考下后转在留资格「介护」，可长期续签",
+   "x": 420,
+   "y": -440,
+   "width": 400,
+   "height": 160,
+   "type": "text"
+  },
+  {
+   "id": "ikusei",
+   "text": "### [[育成就劳]]\n2027 年 4 月起替代技能实习，经机构，不是 DIY 的路",
+   "x": 420,
+   "y": -220,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "nurse",
+   "text": "### 护理学历值多少\n制度上没有免考；初任者研修免除看护士证；实习不算介护经验。价值在考试熟、上手快、面试好讲",
+   "x": 420,
+   "y": -10,
+   "width": 400,
+   "height": 190,
+   "color": "3",
+   "type": "text"
+  },
+  {
+   "id": "path",
+   "text": "### [[关键路径]]\n考试不难排，找雇主才是卡脖子的一步",
+   "x": 420,
+   "y": 240,
+   "width": 400,
+   "height": 140,
+   "color": "1",
+   "type": "text"
+  },
+  {
+   "id": "nec",
+   "text": "### [[必要条件与充分条件]]\n考过三门是必要条件，不等于拿到签证",
+   "x": -260,
+   "y": 320,
+   "width": 520,
+   "height": 130,
+   "type": "text"
+  },
+  {
+   "id": "rev",
+   "text": "### [[可逆决策与不可逆决策]]\n去日本考一趟可以反悔；签契约、搬过去要看仔细",
+   "x": -260,
+   "y": 500,
+   "width": 520,
+   "height": 130,
+   "type": "text"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "center",
+   "toNode": "ssw",
+   "label": "入口"
+  },
+  {
+   "id": "e1",
+   "fromNode": "ssw",
+   "toNode": "short",
+   "label": "去日本考"
+  },
+  {
+   "id": "e2",
+   "fromNode": "short",
+   "toNode": "coe",
+   "label": "考完回国"
+  },
+  {
+   "id": "e3",
+   "fromNode": "ssw",
+   "toNode": "cap",
+   "label": "受限于"
+  },
+  {
+   "id": "e4",
+   "fromNode": "ssw",
+   "toNode": "kfs",
+   "label": "5 年内"
+  },
+  {
+   "id": "e5",
+   "fromNode": "ssw",
+   "toNode": "ikusei",
+   "label": "对比"
+  },
+  {
+   "id": "e6",
+   "fromNode": "center",
+   "toNode": "nurse",
+   "label": "你的底子"
+  },
+  {
+   "id": "e7",
+   "fromNode": "center",
+   "toNode": "path",
+   "label": "最难一步"
+  },
+  {
+   "id": "e8",
+   "fromNode": "center",
+   "toNode": "nec"
+  },
+  {
+   "id": "e9",
+   "fromNode": "center",
+   "toNode": "rev"
+  }
+ ]
+}

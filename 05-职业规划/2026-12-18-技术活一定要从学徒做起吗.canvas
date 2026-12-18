@@ -1,0 +1,253 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 技术活：躲不掉的是经验期\n证一个月能拿，手艺要有人带着干一两年；区别只在谁来带、谁付钱",
+   "x": -200,
+   "y": 0,
+   "width": 460,
+   "height": 200,
+   "color": "4"
+  },
+  {
+   "id": "yx",
+   "type": "text",
+   "text": "### [[隐性知识]]\n做得出来、说不清楚，只能跟着干学会",
+   "x": -780,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "tz",
+   "type": "text",
+   "text": "### [[特种作业操作证]]\n没有就不能干的安全证；2026 年起家用空调改看高处作业证",
+   "x": -780,
+   "y": -200,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "zr",
+   "type": "text",
+   "text": "### [[准入类资格与水平评价类资格]]\n准入证是门票，技能等级证证明水平、能领补贴",
+   "x": -780,
+   "y": 20,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "zg",
+   "type": "text",
+   "text": "### [[证岗转换率]]\n有证不等于有人要你，公司看你干过什么",
+   "x": -780,
+   "y": 240,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "pt",
+   "type": "text",
+   "text": "### [[平台抽成]]\n平台拿走订单金额约四成，师傅多不是员工",
+   "x": -200,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "xc",
+   "type": "text",
+   "text": "### [[幸存者偏差]]\n「润出去很赚钱」多是走通了的人在说",
+   "x": -200,
+   "y": 260,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "cp",
+   "type": "text",
+   "text": "### [[持牌职业]]\n国外电工、制冷工要当地执照，国内的证带不走",
+   "x": 380,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "rk",
+   "type": "text",
+   "text": "### [[资格认可]]\n澳洲 4–6 年经验加实操评估，德国认可后补课",
+   "x": 380,
+   "y": -200,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "td",
+   "type": "text",
+   "text": "### [[特定技能签证]]\n日本建设、汽车整备和介护一样，日语 N4 起步",
+   "x": 380,
+   "y": 20,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "ai",
+   "type": "text",
+   "text": "### [[自动化与增强]]\n现场手艺受 AI 冲击小，诊断工具反而抬高门槛",
+   "x": 380,
+   "y": 240,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "qy",
+   "type": "text",
+   "text": "### [[可迁移能力]]\n护理背景在技术活里用不上，在照护路上用得上",
+   "x": -200,
+   "y": 480,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "jh",
+   "type": "text",
+   "text": "### [[机会成本]]\n同样两年，攒技术经验还是照护经验",
+   "x": 380,
+   "y": 480,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "kn",
+   "type": "text",
+   "text": "### [[可逆决策与不可逆决策]]\n先去现场干几天，比先花钱报班更可逆",
+   "x": -780,
+   "y": 480,
+   "width": 380,
+   "height": 170
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "yx",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "为什么躲不掉"
+  },
+  {
+   "id": "e1",
+   "fromNode": "tz",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "门票"
+  },
+  {
+   "id": "e2",
+   "fromNode": "zr",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "两类证"
+  },
+  {
+   "id": "e3",
+   "fromNode": "zg",
+   "fromSide": "right",
+   "toNode": "center",
+   "toSide": "left",
+   "label": "证之后"
+  },
+  {
+   "id": "e4",
+   "fromNode": "pt",
+   "fromSide": "bottom",
+   "toNode": "center",
+   "toSide": "top",
+   "label": "自己接单"
+  },
+  {
+   "id": "e5",
+   "fromNode": "center",
+   "fromSide": "bottom",
+   "toNode": "xc",
+   "toSide": "top",
+   "label": "别被个例带偏"
+  },
+  {
+   "id": "e6",
+   "fromNode": "cp",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "润出去的门槛"
+  },
+  {
+   "id": "e7",
+   "fromNode": "rk",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "怎么换"
+  },
+  {
+   "id": "e8",
+   "fromNode": "td",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "日本的签证"
+  },
+  {
+   "id": "e9",
+   "fromNode": "ai",
+   "fromSide": "left",
+   "toNode": "center",
+   "toSide": "right",
+   "label": "长期风险"
+  },
+  {
+   "id": "e10",
+   "fromNode": "xc",
+   "fromSide": "bottom",
+   "toNode": "qy",
+   "toSide": "top",
+   "label": "对照自己"
+  },
+  {
+   "id": "e11",
+   "fromNode": "qy",
+   "fromSide": "right",
+   "toNode": "jh",
+   "toSide": "left",
+   "label": "代价"
+  },
+  {
+   "id": "e12",
+   "fromNode": "qy",
+   "fromSide": "left",
+   "toNode": "kn",
+   "toSide": "right",
+   "label": "怎么试"
+  },
+  {
+   "id": "e13",
+   "fromNode": "tz",
+   "fromSide": "top",
+   "toNode": "yx",
+   "toSide": "bottom",
+   "label": "证不是手艺"
+  },
+  {
+   "id": "e14",
+   "fromNode": "cp",
+   "fromSide": "bottom",
+   "toNode": "rk",
+   "toSide": "top",
+   "label": "重新评估"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "nodes": [
+  {
+   "id": "core",
+   "type": "text",
+   "text": "## 替自己把关\n模型怎么变都不会过期的人的活",
+   "x": 0,
+   "y": 0,
+   "width": 440,
+   "height": 150,
+   "color": "4"
+  },
+  {
+   "id": "patch",
+   "type": "text",
+   "text": "### 替模型补短板\n魔法词、绕路办法、长长的不要清单：每代都在删",
+   "x": 620,
+   "y": 0,
+   "width": 400,
+   "height": 140,
+   "color": "1"
+  },
+  {
+   "id": "demand",
+   "type": "text",
+   "text": "### [[有效需求]]\n卡点一：先确认真有人在为它凑合",
+   "x": -560,
+   "y": -380,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "spec",
+   "type": "text",
+   "text": "### [[规格文档]]\n卡点二：要什么、不要什么、做完什么样",
+   "x": -560,
+   "y": -120,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "plan",
+   "type": "text",
+   "text": "### [[执行计划]]\n新手也能照着做、边做边更新的计划",
+   "x": -1060,
+   "y": -120,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "accept",
+   "type": "text",
+   "text": "### [[验收测试]]\n卡点三：把做完写成能检查的样子",
+   "x": 0,
+   "y": -420,
+   "width": 400,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "loop",
+   "type": "text",
+   "text": "### [[反馈回路]]\n让它改完能自己看到结果",
+   "x": 440,
+   "y": -700,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "review",
+   "type": "text",
+   "text": "### [[独立审查]]\n没参与写的另一个来审",
+   "x": 0,
+   "y": -700,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "diff",
+   "type": "text",
+   "text": "### [[差分测试]]\n旧系统当标准答案",
+   "x": -440,
+   "y": -700,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "shadow",
+   "type": "text",
+   "text": "### [[影子流量]]\n真实请求复制一份给新系统",
+   "x": -880,
+   "y": -700,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "readme",
+   "type": "text",
+   "text": "### [[项目说明文件]]\n卡点四：每次纠正写成规则",
+   "x": -560,
+   "y": 360,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "pd",
+   "type": "text",
+   "text": "### [[渐进式披露]]\n入口是地图，细节放别处",
+   "x": -1060,
+   "y": 360,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "tacit",
+   "type": "text",
+   "text": "### [[隐性知识]]\n只在你脑子里的东西，写下来它才看得见",
+   "x": -560,
+   "y": 640,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "rev",
+   "type": "text",
+   "text": "### [[可逆决策与不可逆决策]]\n能撤回的放手，撤不回的每步看",
+   "x": 560,
+   "y": 360,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "sup",
+   "type": "text",
+   "text": "### [[监督悖论]]\n要判断对错得懂行，可交给 AI 越多越不懂",
+   "x": 0,
+   "y": 420,
+   "width": 400,
+   "height": 140,
+   "color": "2"
+  },
+  {
+   "id": "dp",
+   "type": "text",
+   "text": "### [[刻意练习]]\n故意留一块自己动手",
+   "x": -200,
+   "y": 720,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "tr",
+   "type": "text",
+   "text": "### [[可迁移能力]]\n审核质检的判断习惯能搬过来",
+   "x": 240,
+   "y": 720,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "brooks",
+   "type": "text",
+   "text": "### [[布鲁克斯定律]]\n加 agent 不等于更快，瓶颈移到人",
+   "x": 620,
+   "y": -300,
+   "width": 400,
+   "height": 140
+  }
+ ],
+ "edges": [
+  {
+   "id": "patch-core",
+   "fromNode": "patch",
+   "toNode": "core",
+   "label": "对比"
+  },
+  {
+   "id": "demand-core",
+   "fromNode": "demand",
+   "toNode": "core",
+   "label": "属于"
+  },
+  {
+   "id": "spec-core",
+   "fromNode": "spec",
+   "toNode": "core",
+   "label": "属于"
+  },
+  {
+   "id": "plan-spec",
+   "fromNode": "plan",
+   "toNode": "spec",
+   "label": "展开成步骤"
+  },
+  {
+   "id": "accept-core",
+   "fromNode": "accept",
+   "toNode": "core",
+   "label": "属于"
+  },
+  {
+   "id": "loop-accept",
+   "fromNode": "loop",
+   "toNode": "accept",
+   "label": "让它自己跑"
+  },
+  {
+   "id": "review-accept",
+   "fromNode": "review",
+   "toNode": "accept",
+   "label": "补上自评的偏松"
+  },
+  {
+   "id": "diff-accept",
+   "fromNode": "diff",
+   "toNode": "accept",
+   "label": "一种检查"
+  },
+  {
+   "id": "shadow-diff",
+   "fromNode": "shadow",
+   "toNode": "diff",
+   "label": "提供真实输入"
+  },
+  {
+   "id": "readme-core",
+   "fromNode": "readme",
+   "toNode": "core",
+   "label": "属于"
+  },
+  {
+   "id": "pd-readme",
+   "fromNode": "pd",
+   "toNode": "readme",
+   "label": "写法"
+  },
+  {
+   "id": "tacit-readme",
+   "fromNode": "tacit",
+   "toNode": "readme",
+   "label": "写进去"
+  },
+  {
+   "id": "rev-core",
+   "fromNode": "rev",
+   "toNode": "core",
+   "label": "决定放手多少"
+  },
+  {
+   "id": "sup-core",
+   "fromNode": "sup",
+   "toNode": "core",
+   "label": "前提"
+  },
+  {
+   "id": "dp-sup",
+   "fromNode": "dp",
+   "toNode": "sup",
+   "label": "缓解"
+  },
+  {
+   "id": "tr-sup",
+   "fromNode": "tr",
+   "toNode": "sup",
+   "label": "缓解"
+  },
+  {
+   "id": "brooks-core",
+   "fromNode": "brooks",
+   "toNode": "core",
+   "label": "说明为什么更重要"
+  }
+ ]
+}

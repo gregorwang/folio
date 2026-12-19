@@ -1,0 +1,202 @@
+{
+ "nodes": [
+  {
+   "id": "core",
+   "type": "text",
+   "text": "## [[确定性约束与非确定性约束]]\n模型读了再决定，还是程序每次必执行",
+   "x": 0,
+   "y": 0,
+   "width": 400,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "claude",
+   "type": "text",
+   "text": "### [[项目说明文件]]\nCLAUDE.md、AGENTS.md：只写代码里读不到的",
+   "x": -560,
+   "y": -320,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "spec",
+   "type": "text",
+   "text": "### [[规格文档]]\n要什么、不要什么、做完什么样",
+   "x": -560,
+   "y": -640,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "accept",
+   "type": "text",
+   "text": "### [[验收测试]]\n动手前先把「做完」写成能跑的检查",
+   "x": 0,
+   "y": -640,
+   "width": 400,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "e2e",
+   "type": "text",
+   "text": "### [[端到端测试]]\n走一遍真实流程，最难骗",
+   "x": 420,
+   "y": -960,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "prop",
+   "type": "text",
+   "text": "### [[属性测试]]\n一条永远成立的规律，几千个输入去撞",
+   "x": 0,
+   "y": -960,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "diff",
+   "type": "text",
+   "text": "### [[差分测试]]\n旧版当标准答案，列出结论变了的",
+   "x": -420,
+   "y": -960,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "hook",
+   "type": "text",
+   "text": "### [[钩子]]\n每次编辑后、想结束时，程序自动执行",
+   "x": 560,
+   "y": -320,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "deny",
+   "type": "text",
+   "text": "### [[拒绝规则]]\n错一次收不回来的事，一律不许",
+   "x": 560,
+   "y": 320,
+   "width": 400,
+   "height": 140,
+   "color": "1"
+  },
+  {
+   "id": "review",
+   "type": "text",
+   "text": "### [[独立审查]]\n没参与写代码的审查者，不被思路带偏",
+   "x": 0,
+   "y": 360,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "flag",
+   "type": "text",
+   "text": "### [[功能开关]]\n新逻辑默认关，先只对自己打开",
+   "x": -560,
+   "y": 320,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "tacit",
+   "type": "text",
+   "text": "### [[隐性知识]]\n工程直觉：哪步收不回来、什么算证据",
+   "x": -560,
+   "y": 680,
+   "width": 400,
+   "height": 140,
+   "color": "6"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "claude",
+   "toNode": "core",
+   "label": "属于软约束"
+  },
+  {
+   "id": "e1",
+   "fromNode": "hook",
+   "toNode": "core",
+   "label": "属于硬约束"
+  },
+  {
+   "id": "e2",
+   "fromNode": "deny",
+   "toNode": "core",
+   "label": "属于硬约束"
+  },
+  {
+   "id": "e3",
+   "fromNode": "spec",
+   "toNode": "accept",
+   "label": "变成能跑的检查"
+  },
+  {
+   "id": "e4",
+   "fromNode": "accept",
+   "toNode": "core",
+   "label": "检查做成硬约束才不能跳过"
+  },
+  {
+   "id": "e5",
+   "fromNode": "e2e",
+   "toNode": "accept",
+   "label": "一种写法"
+  },
+  {
+   "id": "e6",
+   "fromNode": "prop",
+   "toNode": "accept",
+   "label": "一种写法"
+  },
+  {
+   "id": "e7",
+   "fromNode": "diff",
+   "toNode": "accept",
+   "label": "一种写法"
+  },
+  {
+   "id": "e8",
+   "fromNode": "hook",
+   "toNode": "accept",
+   "label": "想结束时自动跑"
+  },
+  {
+   "id": "e9",
+   "fromNode": "deny",
+   "toNode": "accept",
+   "label": "锁住测试不许改"
+  },
+  {
+   "id": "e10",
+   "fromNode": "review",
+   "toNode": "spec",
+   "label": "对照规格审"
+  },
+  {
+   "id": "e11",
+   "fromNode": "flag",
+   "toNode": "diff",
+   "label": "配合：新旧并存"
+  },
+  {
+   "id": "e12",
+   "fromNode": "tacit",
+   "toNode": "deny",
+   "label": "判断什么收不回来靠它"
+  },
+  {
+   "id": "e13",
+   "fromNode": "claude",
+   "toNode": "spec",
+   "label": "长期规则 对比 一次任务的要求"
+  }
+ ]
+}

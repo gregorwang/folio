@@ -1,0 +1,206 @@
+{
+ "nodes": [
+  {
+   "id": "core",
+   "type": "text",
+   "text": "## 物体感\n按下快、松手弹、跟手、能打断：手指觉得在碰一个实物",
+   "x": 0,
+   "y": 0,
+   "width": 440,
+   "height": 150,
+   "color": "4"
+  },
+  {
+   "id": "manual",
+   "type": "text",
+   "text": "### open-claude-ui\n第三方反编译 Claude 桌面端，数字可学，品牌不搬",
+   "x": -620,
+   "y": -360,
+   "width": 400,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "decomp",
+   "type": "text",
+   "text": "### [[反编译]]\n违反条款；观测可参考，解释别当真",
+   "x": -1120,
+   "y": -360,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "spring",
+   "type": "text",
+   "text": "### [[弹簧动画]]\n不说多少毫秒，说多紧、冲不冲头",
+   "x": 0,
+   "y": -380,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "zeta",
+   "type": "text",
+   "text": "### [[阻尼比]]\n0.6 冲约 9%，1 刚好不冲",
+   "x": 500,
+   "y": -560,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "velo",
+   "type": "text",
+   "text": "### [[速度交接]]\n松手速度交给弹簧，不急刹",
+   "x": 620,
+   "y": -200,
+   "width": 400,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "interrupt",
+   "type": "text",
+   "text": "### [[可中断动画]]\n翻到一半再点能顺着回去",
+   "x": 620,
+   "y": 120,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "slop",
+   "type": "text",
+   "text": "### [[触摸容差]]\n安卓自带约 8dp，不用抄 4 像素死区",
+   "x": 1120,
+   "y": -200,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "spec",
+   "type": "text",
+   "text": "### [[动效规格]]\n五档时长、几组弹簧，全 App 一套",
+   "x": -620,
+   "y": 0,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "stream",
+   "type": "text",
+   "text": "### [[流式输出]]\n边写边长时别给每行加长高动画",
+   "x": -620,
+   "y": 320,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "jank",
+   "type": "text",
+   "text": "### [[掉帧]]\n动画参数再好，掉帧也不顺",
+   "x": 0,
+   "y": 420,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "bp",
+   "type": "text",
+   "text": "### [[基线配置文件]]\n安装时预编译常用页面，少掉帧",
+   "x": 0,
+   "y": 700,
+   "width": 400,
+   "height": 140,
+   "color": "2"
+  },
+  {
+   "id": "app",
+   "type": "text",
+   "text": "### 日语 App 的七处\n松手不弹、甩不认速度、翻卡顿、删行跳、返回接缝、讲解框抖、无启动优化",
+   "x": -1120,
+   "y": 120,
+   "width": 420,
+   "height": 180,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "manual",
+   "toNode": "decomp",
+   "label": "来自"
+  },
+  {
+   "id": "e1",
+   "fromNode": "manual",
+   "toNode": "spec",
+   "label": "提供数字"
+  },
+  {
+   "id": "e2",
+   "fromNode": "spring",
+   "toNode": "core",
+   "label": "带来"
+  },
+  {
+   "id": "e3",
+   "fromNode": "zeta",
+   "toNode": "spring",
+   "label": "决定冲不冲头"
+  },
+  {
+   "id": "e4",
+   "fromNode": "velo",
+   "toNode": "core",
+   "label": "带来"
+  },
+  {
+   "id": "e5",
+   "fromNode": "interrupt",
+   "toNode": "core",
+   "label": "带来"
+  },
+  {
+   "id": "e6",
+   "fromNode": "slop",
+   "toNode": "velo",
+   "label": "先判断是不是拖"
+  },
+  {
+   "id": "e7",
+   "fromNode": "spec",
+   "toNode": "core",
+   "label": "统一节奏"
+  },
+  {
+   "id": "e8",
+   "fromNode": "jank",
+   "toNode": "core",
+   "label": "破坏"
+  },
+  {
+   "id": "e9",
+   "fromNode": "bp",
+   "toNode": "jank",
+   "label": "减少"
+  },
+  {
+   "id": "e10",
+   "fromNode": "stream",
+   "toNode": "jank",
+   "label": "乱加动画会像"
+  },
+  {
+   "id": "e11",
+   "fromNode": "app",
+   "toNode": "spec",
+   "label": "对照"
+  },
+  {
+   "id": "e12",
+   "fromNode": "velo",
+   "toNode": "interrupt",
+   "label": "同一类：接住当前速度"
+  }
+ ]
+}

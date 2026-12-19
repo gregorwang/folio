@@ -1,0 +1,198 @@
+{
+ "nodes": [
+  {
+   "id": "c",
+   "type": "text",
+   "text": "## 电梯维保和挑手艺\n门槛低、需求硬、成长慢、风险集中",
+   "x": -240,
+   "y": 0,
+   "width": 480,
+   "height": 190,
+   "color": "4"
+  },
+  {
+   "id": "tz",
+   "type": "text",
+   "text": "### [[特种设备作业人员证]]\nT 证：18–60 岁、初中、常规体检；外地要劳动合同，所以先进公司再考",
+   "x": -860,
+   "y": -460,
+   "width": 400,
+   "height": 200
+  },
+  {
+   "id": "zs",
+   "type": "text",
+   "text": "### [[准入类资格与水平评价类资格]]\nT 证是门票；电梯安装维修工等级证是加分",
+   "x": -860,
+   "y": -220,
+   "width": 400,
+   "height": 170
+  },
+  {
+   "id": "fw",
+   "type": "text",
+   "text": "### [[服务期]]\n公司出培训费，可约定干满多久；违约金不超过培训费",
+   "x": -860,
+   "y": 0,
+   "width": 400,
+   "height": 170
+  },
+  {
+   "id": "zzp",
+   "type": "text",
+   "text": "### [[招转培]]\n招你干活却让你先掏钱，就走",
+   "x": -860,
+   "y": 220,
+   "width": 400,
+   "height": 150,
+   "color": "1"
+  },
+  {
+   "id": "yx",
+   "type": "text",
+   "text": "### [[隐性知识]]\n一年持证、三年独立、八到十年能手",
+   "x": 440,
+   "y": -460,
+   "width": 400,
+   "height": 170
+  },
+  {
+   "id": "cl",
+   "type": "text",
+   "text": "### [[存量市场]]\n1,231 万台、110 万台超 15 年；钱往维保改造走",
+   "x": 440,
+   "y": -240,
+   "width": 400,
+   "height": 170
+  },
+  {
+   "id": "ax",
+   "type": "text",
+   "text": "### [[按需维保]]\n远程监测后不必 15 天一去；仍是试点",
+   "x": 440,
+   "y": -20,
+   "width": 400,
+   "height": 170
+  },
+  {
+   "id": "bc",
+   "type": "text",
+   "text": "### [[补偿性工资差异]]\n拿到手艺，付出待命、风险和低起薪",
+   "x": 440,
+   "y": 200,
+   "width": 400,
+   "height": 170
+  },
+  {
+   "id": "zsb",
+   "type": "text",
+   "text": "### [[止损标准]]\n三个月：有没有人带、学没学到、安全有没有底线",
+   "x": -240,
+   "y": 320,
+   "width": 480,
+   "height": 170
+  },
+  {
+   "id": "xc",
+   "type": "text",
+   "text": "### [[幸存者偏差]]\n转行故事是走下来又愿意写的人",
+   "x": -240,
+   "y": -320,
+   "width": 480,
+   "height": 150
+  },
+  {
+   "id": "td",
+   "type": "text",
+   "text": "### [[特定技能签证]]\n电梯基本接不上；汽修有汽车整备",
+   "x": -240,
+   "y": 560,
+   "width": 480,
+   "height": 150,
+   "color": "3"
+  },
+  {
+   "id": "jh",
+   "type": "text",
+   "text": "### [[机会成本]]\n一两年里能学到一块完整本事吗",
+   "x": 440,
+   "y": 420,
+   "width": 400,
+   "height": 150
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "tz",
+   "toNode": "c",
+   "label": "门票"
+  },
+  {
+   "id": "e1",
+   "fromNode": "zs",
+   "toNode": "tz",
+   "label": "分类"
+  },
+  {
+   "id": "e2",
+   "fromNode": "fw",
+   "toNode": "tz",
+   "label": "考证谁出钱"
+  },
+  {
+   "id": "e3",
+   "fromNode": "zzp",
+   "toNode": "fw",
+   "label": "对比"
+  },
+  {
+   "id": "e4",
+   "fromNode": "yx",
+   "toNode": "c",
+   "label": "技术含量来自"
+  },
+  {
+   "id": "e5",
+   "fromNode": "cl",
+   "toNode": "c",
+   "label": "需求来自"
+  },
+  {
+   "id": "e6",
+   "fromNode": "ax",
+   "toNode": "cl",
+   "label": "改变工作方式"
+  },
+  {
+   "id": "e7",
+   "fromNode": "bc",
+   "toNode": "c",
+   "label": "代价"
+  },
+  {
+   "id": "e8",
+   "fromNode": "c",
+   "toNode": "zsb",
+   "label": "入行后用"
+  },
+  {
+   "id": "e9",
+   "fromNode": "xc",
+   "toNode": "c",
+   "label": "读案例时防"
+  },
+  {
+   "id": "e10",
+   "fromNode": "c",
+   "toNode": "td",
+   "label": "对比日本"
+  },
+  {
+   "id": "e11",
+   "fromNode": "jh",
+   "toNode": "c",
+   "label": "挑手艺时算"
+  }
+ ]
+}

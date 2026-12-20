@@ -1,0 +1,188 @@
+{
+ "nodes": [
+  {
+   "id": "c",
+   "type": "text",
+   "text": "## 手悬空才抖，要紧吗\n最常见：生理性震颤被放大；分清要靠门诊和抽血",
+   "x": -230,
+   "y": 0,
+   "width": 480,
+   "height": 190,
+   "color": "4"
+  },
+  {
+   "id": "pt",
+   "type": "text",
+   "text": "### [[生理性震颤]]\n人人都有，手悬空时极细的抖，平时看不出",
+   "x": -820,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "ept",
+   "type": "text",
+   "text": "### [[增强型生理性震颤]]\n饿、累、紧张、咖啡因、甲亢把它放大；去掉诱因会减轻",
+   "x": -820,
+   "y": -200,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "type",
+   "type": "text",
+   "text": "### [[静止性震颤与动作性震颤]]\n悬空才抖属于姿势性；帕金森是静止时抖",
+   "x": -820,
+   "y": 20,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "et",
+   "type": "text",
+   "text": "### [[特发性震颤]]\n双侧、持续、至少三年，常有家族史，不随吃饱睡够消失",
+   "x": -820,
+   "y": 240,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "br",
+   "type": "text",
+   "text": "### [[基础比率忽视]]\n先想最常见的原因，不先想最可怕的",
+   "x": -820,
+   "y": 460,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "tsh",
+   "type": "text",
+   "text": "### [[促甲状腺激素]]\n甲亢时 TSH 降低，是最敏感的指标；入职体检多不查",
+   "x": 360,
+   "y": -420,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "tsg",
+   "type": "text",
+   "text": "### [[特种设备作业人员证]]\n电梯 T：无妨碍从事作业的疾病和生理缺陷",
+   "x": 360,
+   "y": -160,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "ty",
+   "type": "text",
+   "text": "### [[特种作业操作证]]\n电工：列帕金森病、影响肢体活动的神经系统疾病；签健康承诺",
+   "x": 360,
+   "y": 80,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "zr",
+   "type": "text",
+   "text": "### [[准入类资格与水平评价类资格]]\n准入类才有身体条件；汽修等级证没有体检门槛",
+   "x": 360,
+   "y": 320,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "bc",
+   "type": "text",
+   "text": "### [[必要条件与充分条件]]\n没写手抖不等于一定能过；签承诺前先查清",
+   "x": 360,
+   "y": 560,
+   "width": 380,
+   "height": 170
+  },
+  {
+   "id": "act",
+   "type": "text",
+   "text": "### 能做的\n规律吃饭、少咖啡、睡够、每周两三次力量训练、干活找支点",
+   "x": -230,
+   "y": 420,
+   "width": 480,
+   "height": 170,
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "pt",
+   "toNode": "ept",
+   "label": "被放大成"
+  },
+  {
+   "id": "e2",
+   "fromNode": "ept",
+   "toNode": "c",
+   "label": "最常见的解释"
+  },
+  {
+   "id": "e3",
+   "fromNode": "type",
+   "toNode": "c",
+   "label": "帮助区分"
+  },
+  {
+   "id": "e4",
+   "fromNode": "et",
+   "toNode": "ept",
+   "label": "容易混淆"
+  },
+  {
+   "id": "e5",
+   "fromNode": "br",
+   "toNode": "c",
+   "label": "判断方法"
+  },
+  {
+   "id": "e6",
+   "fromNode": "tsh",
+   "toNode": "ept",
+   "label": "甲亢是放大原因之一"
+  },
+  {
+   "id": "e7",
+   "fromNode": "tsh",
+   "toNode": "c",
+   "label": "要抽血才能排除"
+  },
+  {
+   "id": "e8",
+   "fromNode": "tsg",
+   "toNode": "c",
+   "label": "电梯的规定"
+  },
+  {
+   "id": "e9",
+   "fromNode": "ty",
+   "toNode": "c",
+   "label": "电工的规定"
+  },
+  {
+   "id": "e10",
+   "fromNode": "zr",
+   "toNode": "tsg",
+   "label": "属于准入类"
+  },
+  {
+   "id": "e11",
+   "fromNode": "bc",
+   "toNode": "ty",
+   "label": "读条文的方法"
+  },
+  {
+   "id": "e12",
+   "fromNode": "c",
+   "toNode": "act",
+   "label": "查清后去做"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "text": "## 特定技能看不看年龄\n法律只有下限：签证 18 岁，考试 17 岁，没有上限。实际在留者六成不到 30 岁，40 岁以上不到 5%。",
+   "x": -260,
+   "y": 0,
+   "width": 520,
+   "height": 200,
+   "type": "text",
+   "color": "4"
+  },
+  {
+   "id": "ssw",
+   "text": "### [[特定技能签证]]\n18 岁以上、无上限；1 号累计最长 5 年",
+   "x": -820,
+   "y": -380,
+   "width": 400,
+   "height": 140,
+   "type": "text"
+  },
+  {
+   "id": "kfs",
+   "text": "### [[介护福祉士]]\n介护没有 2 号，5 年内考下才能长期留",
+   "x": -820,
+   "y": -180,
+   "width": 400,
+   "height": 140,
+   "type": "text"
+  },
+  {
+   "id": "family",
+   "text": "### [[家族滞在]]\n2 号和在留资格「介护」可带配偶子女，1 号原则不行",
+   "x": -820,
+   "y": 20,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "short",
+   "text": "### [[短期滞在]]\n介护等考试在日本每月考，短期签证能考",
+   "x": -820,
+   "y": 230,
+   "width": 400,
+   "height": 140,
+   "type": "text"
+  },
+  {
+   "id": "ban",
+   "text": "### [[募集采用年龄限制禁止]]\n日本招聘原则上不能设年龄限制，有六类例外",
+   "x": 420,
+   "y": -380,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "self",
+   "text": "### [[自选择偏差]]\n在留者年轻，一部分是因为来的人本来就年轻",
+   "x": 420,
+   "y": -170,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "base",
+   "text": "### [[基础比率忽视]]\n30 多岁占三成半，是大群体，不是例外",
+   "x": 420,
+   "y": 40,
+   "width": 400,
+   "height": 140,
+   "type": "text",
+   "color": "3"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "ssw",
+   "toNode": "center",
+   "label": "规定下限"
+  },
+  {
+   "id": "e1",
+   "fromNode": "kfs",
+   "toNode": "ssw",
+   "label": "5 年后的出路"
+  },
+  {
+   "id": "e2",
+   "fromNode": "family",
+   "toNode": "kfs",
+   "label": "转过去后可以"
+  },
+  {
+   "id": "e3",
+   "fromNode": "short",
+   "toNode": "center",
+   "label": "考试入口"
+  },
+  {
+   "id": "e4",
+   "fromNode": "ban",
+   "toNode": "center",
+   "label": "限制广告写年龄"
+  },
+  {
+   "id": "e5",
+   "fromNode": "self",
+   "toNode": "center",
+   "label": "解释分布"
+  },
+  {
+   "id": "e6",
+   "fromNode": "base",
+   "toNode": "self",
+   "label": "一起读数据"
+  }
+ ]
+}

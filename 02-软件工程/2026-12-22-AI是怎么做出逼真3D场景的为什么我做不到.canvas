@@ -1,0 +1,300 @@
+{
+ "nodes": [
+  {
+   "id": "core",
+   "type": "text",
+   "text": "## 逼真 3D 场景\n代码搭出来，再由电脑把光算出来",
+   "x": 0,
+   "y": 0,
+   "width": 440,
+   "height": 140,
+   "color": "4"
+  },
+  {
+   "id": "gen",
+   "type": "text",
+   "text": "### [[程序化生成]]\n写长树的规则，不捏每棵树",
+   "x": -1000,
+   "y": -420,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "inst",
+   "type": "text",
+   "text": "### [[实例化]]\n六棵树盖章近一万下",
+   "x": -1000,
+   "y": -160,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "pbr",
+   "type": "text",
+   "text": "### [[基于物理的材质]]\n粗糙度和透光决定像不像塑料",
+   "x": -520,
+   "y": -420,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "sh",
+   "type": "text",
+   "text": "### [[着色器]]\n算每个点颜色的小程序",
+   "x": -520,
+   "y": -640,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "fog",
+   "type": "text",
+   "text": "### [[体积雾]]\n真的在空间里放一团有浓淡的雾",
+   "x": -40,
+   "y": -420,
+   "width": 380,
+   "height": 130
+  },
+  {
+   "id": "ren",
+   "type": "text",
+   "text": "### [[渲染]]\n给搭好的模型按下快门",
+   "x": 560,
+   "y": 0,
+   "width": 380,
+   "height": 130,
+   "color": "5"
+  },
+  {
+   "id": "rt",
+   "type": "text",
+   "text": "### [[实时渲染与离线渲染]]\n16 毫秒一张，还是几分钟一张",
+   "x": 1080,
+   "y": -180,
+   "width": 400,
+   "height": 140
+  },
+  {
+   "id": "pt",
+   "type": "text",
+   "text": "### [[路径追踪]]\n跟着光线走，反光自动是对的",
+   "x": 1080,
+   "y": 60,
+   "width": 400,
+   "height": 130
+  },
+  {
+   "id": "scale",
+   "type": "text",
+   "text": "### [[尺度交接]]\n每个尺度重建一个场景，偷偷换场",
+   "x": 440,
+   "y": -420,
+   "width": 400,
+   "height": 130
+  },
+  {
+   "id": "fp",
+   "type": "text",
+   "text": "### [[浮点精度]]\n数字只记得住约 7 位",
+   "x": 440,
+   "y": -640,
+   "width": 400,
+   "height": 130
+  },
+  {
+   "id": "loop",
+   "type": "text",
+   "text": "### [[反馈回路]]\n渲染，打开看，改最假的三处",
+   "x": 0,
+   "y": 320,
+   "width": 440,
+   "height": 140,
+   "color": "3"
+  },
+  {
+   "id": "rev",
+   "type": "text",
+   "text": "### [[独立审查]]\n另找一个没参与的 AI 挑刺",
+   "x": -560,
+   "y": 320,
+   "width": 400,
+   "height": 130
+  },
+  {
+   "id": "acc",
+   "type": "text",
+   "text": "### [[验收测试]]\n能查有没有黑屏，查不了好不好看",
+   "x": 560,
+   "y": 320,
+   "width": 400,
+   "height": 130
+  },
+  {
+   "id": "tac",
+   "type": "text",
+   "text": "### [[隐性知识]]\n一眼看出哪里假，要靠看得多",
+   "x": -560,
+   "y": 540,
+   "width": 400,
+   "height": 130
+  },
+  {
+   "id": "sur",
+   "type": "text",
+   "text": "### [[幸存者偏差]]\n演示是从很多次里挑出来的",
+   "x": 560,
+   "y": 540,
+   "width": 400,
+   "height": 130,
+   "color": "1"
+  },
+  {
+   "id": "me",
+   "type": "text",
+   "text": "## 为什么我做不到\n七成是流程：它看不见，也没改几轮",
+   "x": 0,
+   "y": 560,
+   "width": 440,
+   "height": 150,
+   "color": "2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "gen",
+   "toNode": "core",
+   "label": "长出形状",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e1",
+   "fromNode": "gen",
+   "toNode": "inst",
+   "label": "配合",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e2",
+   "fromNode": "inst",
+   "toNode": "core",
+   "label": "种满山谷",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e3",
+   "fromNode": "pbr",
+   "toNode": "core",
+   "label": "决定质感",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "sh",
+   "toNode": "pbr",
+   "label": "负责计算",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e5",
+   "fromNode": "fog",
+   "toNode": "core",
+   "label": "带来空气感",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e6",
+   "fromNode": "scale",
+   "toNode": "core",
+   "label": "让镜头跨越尺度",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e7",
+   "fromNode": "fp",
+   "toNode": "scale",
+   "label": "导致必须换单位",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e8",
+   "fromNode": "core",
+   "toNode": "ren",
+   "label": "最后一步",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e9",
+   "fromNode": "ren",
+   "toNode": "rt",
+   "label": "分两条路",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e10",
+   "fromNode": "ren",
+   "toNode": "pt",
+   "label": "离线的主要方法",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e11",
+   "fromNode": "loop",
+   "toNode": "core",
+   "label": "让它越来越真",
+   "fromSide": "top",
+   "toSide": "bottom"
+  },
+  {
+   "id": "e12",
+   "fromNode": "rev",
+   "toNode": "loop",
+   "label": "补上盲点",
+   "fromSide": "right",
+   "toSide": "left"
+  },
+  {
+   "id": "e13",
+   "fromNode": "acc",
+   "toNode": "loop",
+   "label": "只能管一部分",
+   "fromSide": "left",
+   "toSide": "right"
+  },
+  {
+   "id": "e14",
+   "fromNode": "tac",
+   "toNode": "rev",
+   "label": "决定挑得准不准",
+   "fromSide": "top",
+   "toSide": "bottom"
+  },
+  {
+   "id": "e15",
+   "fromNode": "loop",
+   "toNode": "me",
+   "label": "缺了它就停在第一稿",
+   "fromSide": "bottom",
+   "toSide": "top"
+  },
+  {
+   "id": "e16",
+   "fromNode": "sur",
+   "toNode": "me",
+   "label": "让差距看起来更大",
+   "fromSide": "left",
+   "toSide": "right"
+  }
+ ]
+}

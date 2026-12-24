@@ -1,0 +1,136 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "text": "## 日本招外国人的岗位要什么\n52 条广告：最常见的是 N2〜N3，加上人已经在日本",
+   "x": -260,
+   "y": 0,
+   "width": 520,
+   "height": 200,
+   "type": "text",
+   "color": "4"
+  },
+  {
+   "id": "must",
+   "text": "### [[必须条件与欢迎条件]]\n必須缺了不看简历，歓迎是加分",
+   "x": -820,
+   "y": -320,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "over",
+   "text": "### [[海外在住可否]]\n介护 17 条只有 2 条收海外的人",
+   "x": -820,
+   "y": -120,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "ssw",
+   "text": "### [[特定技能签证]]\n法律要 N4，雇主多数要 N3 以上",
+   "x": -820,
+   "y": 80,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "gjk",
+   "text": "### [[技人国签证]]\n18 条里 16 条要 N2 以上或商务日语",
+   "x": -820,
+   "y": 280,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "coe",
+   "text": "### [[在留资格认定证明书]]\n收海外的人，就要走这张纸",
+   "x": 420,
+   "y": -320,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "fix",
+   "text": "### [[固定残業代]]\n月薪里先装进了加班费",
+   "x": 420,
+   "y": -120,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "sig",
+   "text": "### [[信号理论]]\nN2 证书让没见过面的雇主放心",
+   "x": 420,
+   "y": 80,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  },
+  {
+   "id": "kfs",
+   "text": "### [[介护福祉士]]\n有广告把想考它写成必须",
+   "x": 420,
+   "y": 280,
+   "width": 400,
+   "height": 150,
+   "type": "text"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "must",
+   "toNode": "center",
+   "label": "读广告的第一步"
+  },
+  {
+   "id": "e1",
+   "fromNode": "over",
+   "toNode": "center",
+   "label": "最先筛掉人的一栏"
+  },
+  {
+   "id": "e2",
+   "fromNode": "ssw",
+   "toNode": "center",
+   "label": "介护、宿泊、汽车、地勤"
+  },
+  {
+   "id": "e3",
+   "fromNode": "gjk",
+   "toNode": "center",
+   "label": "前台、通译、营业"
+  },
+  {
+   "id": "e4",
+   "fromNode": "over",
+   "toNode": "coe",
+   "label": "收海外的人才需要"
+  },
+  {
+   "id": "e5",
+   "fromNode": "fix",
+   "toNode": "center",
+   "label": "看工资时拆开"
+  },
+  {
+   "id": "e6",
+   "fromNode": "sig",
+   "toNode": "center",
+   "label": "为什么都要证书"
+  },
+  {
+   "id": "e7",
+   "fromNode": "ssw",
+   "toNode": "kfs",
+   "label": "5 年内的下一步"
+  }
+ ]
+}

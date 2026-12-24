@@ -1,0 +1,292 @@
+{
+ "nodes": [
+  {
+   "id": "center",
+   "type": "text",
+   "text": "## 韩国 IMF 危机后去日本的人\n其实是两拨，中间隔了十几年",
+   "x": 0,
+   "y": 0,
+   "width": 380,
+   "height": 170,
+   "color": "4"
+  },
+  {
+   "id": "crisis",
+   "type": "text",
+   "text": "### 1997 年危机\n失业率 2.6% 到 8% 以上，实际工资跌 9.3%，几乎没有失业保险",
+   "x": -480,
+   "y": -420,
+   "width": 380,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "pushpull",
+   "type": "text",
+   "text": "### 推拉理论\n推：债、失业；拉：日元、熟人、缺人；中间有签证门槛",
+   "x": 0,
+   "y": -420,
+   "width": 380,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "network",
+   "type": "text",
+   "text": "### 移民网络\n危机前已有 5.2 万人在那边，后来的人有人接",
+   "x": 480,
+   "y": -420,
+   "width": 380,
+   "height": 170,
+   "color": "1"
+  },
+  {
+   "id": "w1",
+   "type": "text",
+   "text": "### 第一拨 1998 年前后\n短期签证过期不走，滞留者一年多一万，六成女性",
+   "x": -600,
+   "y": 0,
+   "width": 380,
+   "height": 170,
+   "color": "2"
+  },
+  {
+   "id": "w2",
+   "type": "text",
+   "text": "### 第二拨 2010 年代起\n正式签证，2019 年 2,469 人，2025 年 2,257 人",
+   "x": 600,
+   "y": 0,
+   "width": 380,
+   "height": 170,
+   "color": "5"
+  },
+  {
+   "id": "it",
+   "type": "text",
+   "text": "### 中间的 IT 桥\n政府出七成学费，技术签证 2001 年 314 人到 2007 年 1,999 人",
+   "x": 0,
+   "y": 300,
+   "width": 380,
+   "height": 170,
+   "color": "3"
+  },
+  {
+   "id": "dual",
+   "type": "text",
+   "text": "### 劳动力市场二元结构\n冰河期关的是正式员工的门，小企业一直缺人",
+   "x": -1060,
+   "y": -260,
+   "width": 380,
+   "height": 170,
+   "color": "2"
+  },
+  {
+   "id": "stay",
+   "type": "text",
+   "text": "### 短期滞在\n能进门，不能工作；过期就成了滞留",
+   "x": -1060,
+   "y": 0,
+   "width": 380,
+   "height": 170,
+   "color": "2"
+  },
+  {
+   "id": "desk",
+   "type": "text",
+   "text": "### 技能降级\n原来的本事不算数，干几年也没有证明",
+   "x": -1060,
+   "y": 260,
+   "width": 380,
+   "height": 170,
+   "color": "2"
+  },
+  {
+   "id": "visa",
+   "type": "text",
+   "text": "### 技人国、特定技能签证\n能工作的身份，经验写得进简历",
+   "x": 1060,
+   "y": 0,
+   "width": 380,
+   "height": 170,
+   "color": "5"
+  },
+  {
+   "id": "stock",
+   "type": "text",
+   "text": "### 存量与流量\n滞留人数是存量，每年就业是流量，不能直接比",
+   "x": 1060,
+   "y": -260,
+   "width": 380,
+   "height": 170,
+   "color": "6"
+  },
+  {
+   "id": "surv",
+   "type": "text",
+   "text": "### 幸存者偏差、自选择偏差\n开店成功的人留下了故事，其他人没有",
+   "x": -600,
+   "y": 560,
+   "width": 380,
+   "height": 170,
+   "color": "6"
+  },
+  {
+   "id": "scar",
+   "type": "text",
+   "text": "### 疤痕效应、世代效应\n危机时毕业的男性约十年才追平收入",
+   "x": -480,
+   "y": -680,
+   "width": 380,
+   "height": 170,
+   "color": "6"
+  },
+  {
+   "id": "today",
+   "type": "text",
+   "text": "### 对今天的中国人\n正门开着；语言、身份、等得起的时间决定差别",
+   "x": 360,
+   "y": 560,
+   "width": 380,
+   "height": 170,
+   "color": "4"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "crisis",
+   "toNode": "w1",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "逼走"
+  },
+  {
+   "id": "e1",
+   "fromNode": "crisis",
+   "toNode": "scar",
+   "fromSide": "top",
+   "toSide": "bottom",
+   "label": "留下"
+  },
+  {
+   "id": "e2",
+   "fromNode": "crisis",
+   "toNode": "pushpull",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "是推力"
+  },
+  {
+   "id": "e3",
+   "fromNode": "network",
+   "toNode": "pushpull",
+   "fromSide": "left",
+   "toSide": "right",
+   "label": "是拉力"
+  },
+  {
+   "id": "e4",
+   "fromNode": "pushpull",
+   "toNode": "center",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "解释"
+  },
+  {
+   "id": "e5",
+   "fromNode": "center",
+   "toNode": "w1",
+   "fromSide": "left",
+   "toSide": "right",
+   "label": "第一拨"
+  },
+  {
+   "id": "e6",
+   "fromNode": "center",
+   "toNode": "w2",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "第二拨"
+  },
+  {
+   "id": "e7",
+   "fromNode": "center",
+   "toNode": "it",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "中间还有"
+  },
+  {
+   "id": "e8",
+   "fromNode": "it",
+   "toNode": "w2",
+   "fromSide": "right",
+   "toSide": "bottom",
+   "label": "铺路"
+  },
+  {
+   "id": "e9",
+   "fromNode": "dual",
+   "toNode": "w1",
+   "fromSide": "right",
+   "toSide": "top",
+   "label": "给出缺口"
+  },
+  {
+   "id": "e10",
+   "fromNode": "stay",
+   "toNode": "w1",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "入境方式"
+  },
+  {
+   "id": "e11",
+   "fromNode": "w1",
+   "toNode": "desk",
+   "fromSide": "left",
+   "toSide": "right",
+   "label": "导致"
+  },
+  {
+   "id": "e12",
+   "fromNode": "w1",
+   "toNode": "surv",
+   "fromSide": "bottom",
+   "toSide": "top",
+   "label": "看它的结局要防"
+  },
+  {
+   "id": "e13",
+   "fromNode": "w2",
+   "toNode": "visa",
+   "fromSide": "right",
+   "toSide": "left",
+   "label": "靠"
+  },
+  {
+   "id": "e14",
+   "fromNode": "stock",
+   "toNode": "w2",
+   "fromSide": "left",
+   "toSide": "top",
+   "label": "读数字时要分清"
+  },
+  {
+   "id": "e15",
+   "fromNode": "w1",
+   "toNode": "today",
+   "fromSide": "bottom",
+   "toSide": "left",
+   "label": "对比"
+  },
+  {
+   "id": "e16",
+   "fromNode": "w2",
+   "toNode": "today",
+   "fromSide": "bottom",
+   "toSide": "right",
+   "label": "更像"
+  }
+ ]
+}
